@@ -1,58 +1,20 @@
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/FundamentalDomainHaarParseval.lean:31:155: this tactic is never executed
+    smul_eq_mul, Finset.sum_mul, Finset.mul_sum, RingHom.coe_coe]
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/FundamentalDomainHaarParseval.lean:31:83: Unused tactic linter: `exact _root_.PositivityTheory.ThKW.fundamental_domain_parseval_global` does nothing
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [160694/160700] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WittChangeBasisUnitaryIso (96s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIso.lean:22:52: try 'simp' instead of 'simpa'
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/FundamentalDomainHaarParseval.lean:31:155: Unused tactic linter: `(intros;
-  apply _root_.PositivityTheory.ThKW.fundamental_domain_parseval_global <;> assumption)` does nothing
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [160695/160700] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPtAnti (141s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPtAnti.lean:50:25: This simp argument is unused:
+  zero_mul
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160604/160612] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.LagrangianDarbouxThetaModel
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxThetaModel.lean:21:75: this tactic is never executed
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_zero, mul_one, add_zero, zero_add, mul_neg, neg_zero, neg_neg]
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxThetaModel.lean:21:139: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxThetaModel.lean:21:75: Unused tactic linter: `exact _root_.GlobalTheory.DblThetaProd.thetaTr_coDbl_boxFun_k` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxThetaModel.lean:21:139: Unused tactic linter: `(intros;
-  apply _root_.GlobalTheory.DblThetaProd.thetaTr_coDbl_boxFun_k <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [160605/160614] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.WpSDat (390s)
-⚠ [160607/160614] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.WeilPairGlobalCharacter
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/WeilPairGlobalCharacter.lean:28:80: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/WeilPairGlobalCharacter.lean:28:149: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/WeilPairGlobalCharacter.lean:28:80: Unused tactic linter: `exact _root_.PositivityTheory.ThKW.weil_pair_global_character_lift` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/WeilPairGlobalCharacter.lean:28:149: Unused tactic linter: `(intros;
-  apply _root_.PositivityTheory.ThKW.weil_pair_global_character_lift <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160609/160634] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ThetaInnerProductFormula
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaInnerProductFormula.lean:19:62: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaInnerProductFormula.lean:19:113: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaInnerProductFormula.lean:19:62: Unused tactic linter: `exact _root_.GlobalTheory.DblTargetThetaF.main_k` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaInnerProductFormula.lean:19:113: Unused tactic linter: `(intros; apply _root_.GlobalTheory.DblTargetThetaF.main_k <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160610/160634] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ExistsIsThetaFunOFNeZeroK
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsIsThetaFunOFNeZeroK.lean:26:2: Try this: 
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [160696/160702] Built Development.AbelianVarietyTheory.Definitions.Divisors.DetNeZeroOfIsWittBasis (116s)
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:132:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -60,22 +22,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [160611/160634] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ExistsNonzeroThetaFunction
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsNonzeroThetaFunction.lean:16:83: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsNonzeroThetaFunction.lean:16:155: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsNonzeroThetaFunction.lean:16:83: Unused tactic linter: `exact _root_.GlobalTheory.ThetaNonzeroF.exists_isThetaFunOF_ne_zero_k` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsNonzeroThetaFunction.lean:16:155: Unused tactic linter: `(intros;
-  apply _root_.GlobalTheory.ThetaNonzeroF.exists_isThetaFunOF_ne_zero_k <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160613/160634] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ExistsVacSplitK
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsVacSplitK.lean:76:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:162:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -83,101 +30,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsVacSplitK.lean:102:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsVacSplitK.lean:132:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-⚠ [160616/160634] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ThetaDoublingInnerProduct
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaDoublingInnerProduct.lean:20:68: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaDoublingInnerProduct.lean:20:125: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaDoublingInnerProduct.lean:20:68: Unused tactic linter: `exact _root_.GlobalTheory.DblHeis.heisOF_dblG_deltaT_k` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThetaDoublingInnerProduct.lean:20:125: Unused tactic linter: `(intros; apply _root_.GlobalTheory.DblHeis.heisOF_dblG_deltaT_k <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160619/160635] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.MainLawK (354s)
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:37:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:109:8: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:110:8: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:108:50: Unused tactic linter: `done` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:109:8: Unused tactic linter: `(simp [mtF, matHomF]; exact map_one _)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/MainLawK.lean:110:8: Unused tactic linter: `(simp [mtF, matHomF]; rfl)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160620/160635] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ExistsThetaFunctionalSplitIdempotent
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsThetaFunctionalSplitIdempotent.lean:22:76: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsThetaFunctionalSplitIdempotent.lean:22:141: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsThetaFunctionalSplitIdempotent.lean:22:76: Unused tactic linter: `exact _root_.GlobalTheory.SplitInvFormF.exists_invForm_split_k` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ExistsThetaFunctionalSplitIdempotent.lean:22:141: Unused tactic linter: `(intros;
-  apply _root_.GlobalTheory.SplitInvFormF.exists_invForm_split_k <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160621/160635] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.UnitaryCharacterTrivialOfLocal
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/UnitaryCharacterTrivialOfLocal.lean:16:81: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/UnitaryCharacterTrivialOfLocal.lean:16:151: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/UnitaryCharacterTrivialOfLocal.lean:16:81: Unused tactic linter: `exact _root_.PositivityTheory.ThKW.unitary_character_trivial_global` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/UnitaryCharacterTrivialOfLocal.lean:16:151: Unused tactic linter: `(intros;
-  apply _root_.PositivityTheory.ThKW.unitary_character_trivial_global <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [160622/160636] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.ExistsInvFormDblK (174s)
-⚠ [160623/160636] Replayed Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FourierTransformBijective
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FourierTransformBijective.lean:8:8: automatically included section variable(s) unused in theorem `_private.Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FourierTransformBijective.0.cond_one`:
-  [IsUltrametricDist K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsUltrametricDist K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FourierTransformBijective.lean:308:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FourierTransformBijective.lean:309:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:163:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -185,16 +38,163 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [160624/160636] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.LagrangianDarbouxSchrodingerUnitary (176s)
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxSchrodingerUnitary.lean:39:70: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:164:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:169:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:171:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [160697/160702] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SiegelParabolicChartLeviBlock (83s)
+⚠ [160698/160702] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WittChangeBasisUnitaryIsoStatement (123s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:60: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxSchrodingerUnitary.lean:39:129: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:109: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxSchrodingerUnitary.lean:39:70: Unused tactic linter: `exact _root_.GlobalTheory.SiegelLawDblTargetF.main_law_k` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:60: Unused tactic linter: `exact GlobalTheory.SWLinkChart.exists_isChartW` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/LagrangianDarbouxSchrodingerUnitary.lean:39:129: Unused tactic linter: `(intros; apply _root_.GlobalTheory.SiegelLawDblTargetF.main_law_k <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:109: Unused tactic linter: `(intros; apply GlobalTheory.SWLinkChart.exists_isChartW <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [160699/160704] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.StandardCompactUnderWittChart (162s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChart.lean:32:2: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [160700/160704] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SiegelParabolicChartLeviBlockStatement (161s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:57: Unused tactic linter: `exact GlobalTheory.SWLink.Sieg.siegel_chart` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:103: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Sieg.siegel_chart <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [160701/160706] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.StandardCompactUnderWittChartStatement (164s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:48: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:85: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:48: Unused tactic linter: `exact GlobalTheory.SWLink.stdK_iff` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:85: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.stdK_iff <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [160702/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitaryGroupConjHermitianAutomorphisms (163s)
+✔ [160703/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.DarbouxBasisAdaptedCoordinates (169s)
+⚠ [160704/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitaryGroupConjHermitianAutomorphismsStatement (169s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:101: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:56: Unused tactic linter: `exact GlobalTheory.SWLink.Conj.exists_conj` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:101: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Conj.exists_conj <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [160705/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TamagawaMeasureMatrixAdeles (163s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:32:50: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:44:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:51:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:52:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:80:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [160706/160710] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.DarbouxBasisAdaptedCoordinatesStatement (165s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:59: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:59: Unused tactic linter: `exact GlobalTheory.SWLink.Darb.exists_adapted` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:107: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Darb.exists_adapted <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [160707/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TamagawaMeasureMatrixAdelesStatement (168s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:111: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:61: Unused tactic linter: `exact GlobalTheory.SWLinkMeas.exists_isTamagawa` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:111: Unused tactic linter: `(intros; apply GlobalTheory.SWLinkMeas.exists_isTamagawa <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [160708/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeilRepresentationSeesawSchwartz (170s)
+✔ [160709/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.HaarAverageFundamentalDomainDescent (169s)
+⚠ [160710/160717] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeilRepresentationSeesawSchwartzStatement (173s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:99: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:55: Unused tactic linter: `exact GlobalTheory.SWTrans.exists_isTrans` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:99: Unused tactic linter: `(intros; apply GlobalTheory.SWTrans.exists_isTrans <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
