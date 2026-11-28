@@ -1,20 +1,44 @@
-    smul_eq_mul, Finset.sum_mul, Finset.mul_sum, RingHom.coe_coe]
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:54:2: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [160694/160700] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WittChangeBasisUnitaryIso (96s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIso.lean:22:52: try 'simp' instead of 'simpa'
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-⚠ [160695/160700] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPtAnti (141s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPtAnti.lean:50:25: This simp argument is unused:
-  zero_mul
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:55:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:56:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:66:4: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:101:21: This simp argument is unused:
+  Set.indicator_of_mem hq
 
 Hint: Omit it from the simp argument list.
-  [apply] simp only [mul_zero, mul_one, add_zero, zero_add, mul_neg, neg_zero, neg_neg]
+  [apply] simp [g, hq]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [160696/160702] Built Development.AbelianVarietyTheory.Definitions.Divisors.DetNeZeroOfIsWittBasis (116s)
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:132:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SchrodingerLatticeIntegralNonvanishing.lean:102:22: This simp argument is unused:
+  Set.indicator_of_notMem hq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [g, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [160726/160733] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.PullbackMemSB (447s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PullbackMemSB.lean:22:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -22,7 +46,8 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:162:2: Try this: 
+⚠ [160727/160733] Built Development.AbelianVarietyTheory.Definitions.Divisors.SecSpaceBotNeBot (457s)
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:149:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -30,7 +55,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:163:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:150:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -38,7 +63,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:164:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:151:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -46,7 +71,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:169:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:159:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -54,7 +79,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/DetNeZeroOfIsWittBasis.lean:171:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:161:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -62,70 +87,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-✔ [160697/160702] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SiegelParabolicChartLeviBlock (83s)
-⚠ [160698/160702] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WittChangeBasisUnitaryIsoStatement (123s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:60: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:109: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:60: Unused tactic linter: `exact GlobalTheory.SWLinkChart.exists_isChartW` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WittChangeBasisUnitaryIsoStatement.lean:17:109: Unused tactic linter: `(intros; apply GlobalTheory.SWLinkChart.exists_isChartW <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160699/160704] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.StandardCompactUnderWittChart (162s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChart.lean:32:2: Unused tactic linter: `beta_reduce` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160700/160704] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SiegelParabolicChartLeviBlockStatement (161s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:57: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:103: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:57: Unused tactic linter: `exact GlobalTheory.SWLink.Sieg.siegel_chart` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelParabolicChartLeviBlockStatement.lean:17:103: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Sieg.siegel_chart <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160701/160706] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.StandardCompactUnderWittChartStatement (164s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:48: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:85: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:48: Unused tactic linter: `exact GlobalTheory.SWLink.stdK_iff` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StandardCompactUnderWittChartStatement.lean:17:85: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.stdK_iff <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [160702/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitaryGroupConjHermitianAutomorphisms (163s)
-✔ [160703/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.DarbouxBasisAdaptedCoordinates (169s)
-⚠ [160704/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitaryGroupConjHermitianAutomorphismsStatement (169s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:56: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:101: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:56: Unused tactic linter: `exact GlobalTheory.SWLink.Conj.exists_conj` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryGroupConjHermitianAutomorphismsStatement.lean:17:101: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Conj.exists_conj <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160705/160708] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TamagawaMeasureMatrixAdeles (163s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:32:50: try 'simp' instead of 'simpa'
-
-Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:44:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:162:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -133,7 +95,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:51:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:163:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -141,7 +103,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:52:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:165:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -149,7 +111,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdeles.lean:80:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Definitions/Divisors/SecSpaceBotNeBot.lean:177:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -157,44 +119,82 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [160706/160710] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.DarbouxBasisAdaptedCoordinatesStatement (165s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:59: this tactic is never executed
+⚠ [160728/160734] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SiegelMapIntegrableDistribution (72s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:29:0: automatically included section variable(s) unused in theorem `GlobalTheory.HaarPull.pureA_mulVec_glue`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:107: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:90:2: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:59: Unused tactic linter: `exact GlobalTheory.SWLink.Darb.exists_adapted` does nothing
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DarbouxBasisAdaptedCoordinatesStatement.lean:17:107: Unused tactic linter: `(intros; apply GlobalTheory.SWLink.Darb.exists_adapted <;> assumption)` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:91:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [160707/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TamagawaMeasureMatrixAdelesStatement (168s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:61: this tactic is never executed
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:111: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:92:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:61: Unused tactic linter: `exact GlobalTheory.SWLinkMeas.exists_isTamagawa` does nothing
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TamagawaMeasureMatrixAdelesStatement.lean:17:111: Unused tactic linter: `(intros; apply GlobalTheory.SWLinkMeas.exists_isTamagawa <;> assumption)` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:93:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [160708/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeilRepresentationSeesawSchwartz (170s)
-✔ [160709/160713] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.HaarAverageFundamentalDomainDescent (169s)
-⚠ [160710/160717] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeilRepresentationSeesawSchwartzStatement (173s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:55: this tactic is never executed
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:99: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:94:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:55: Unused tactic linter: `exact GlobalTheory.SWTrans.exists_isTrans` does nothing
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilRepresentationSeesawSchwartzStatement.lean:17:99: Unused tactic linter: `(intros; apply GlobalTheory.SWTrans.exists_isTrans <;> assumption)` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelMapIntegrableDistribution.lean:113:15: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [160729/160734] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubledDarbouxCoordinates (91s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DoubledDarbouxCoordinates.lean:33:0: automatically included section variable(s) unused in theorem `GlobalTheory.DblIntw.exists_dblEquiv`:
+  [NumberField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DoubledDarbouxCoordinates.lean:63:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DoubledDarbouxCoordinates.lean:149:10: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DoubledDarbouxCoordinates.lean:243:77: This simp argument is unused:
+  neg_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dblE, topC, botC, sumElim_dotProduct_sumElim, dotProduct_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
