@@ -137,9 +137,10 @@ Nothing below is on `main`. #5 is stacked on #4 and #6 on #5; #12's base is the 
   `verification/RUN-ON-CLOUD.md` once #4 is merged.
 - **Extrapolations.** Step 3 and 4 figures come from smaller exports, not from the solution. The
   time left for step 2 assumes the recent VM rate.
-- **Step 3 and 4 sizing is unconfirmed.** The only full-size figures read are Sutherland's published
-  ones (kernel peak memory 82.6 to 98.8 GiB, 9 to 72 hours on one thread). They do not support the
-  "about 150 GB RAM per kernel, about 4 hours each" figures from the notes. See
+- **Step 4 sizing is unconfirmed.** The notes' "about 150 GB RAM per kernel, about 4 hours each" is
+  their own estimate. The only full-size figures read are Sutherland's published ones (kernel peak
+  memory 82.6 to 98.8 GiB, 9 to 72 hours on one thread), which do not support it. The step 3 figures
+  (163 GB peak, 1 h 20 min) are measured in the notes. See
   [`independent-checks-2026-11-28.md`](verification/independent-checks-2026-11-28.md#7-what-this-does-and-does-not-change-for-this-fork).
 
 ### Spreading the work over machines (tried for step 2)

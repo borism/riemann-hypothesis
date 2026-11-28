@@ -157,17 +157,20 @@ at `f98860c0`:
 - **Not new evidence about the proof.** The original source has been checked end to end by others,
   as reported above. A pass in this fork would be our own reproducible check of the old source,
   not independent news about upstream. Results from this fork should not be offered to upstream.
-- **Sizing for steps 3 and 4.** The README says those figures come from smaller exports. The only
-  full-size figures read are Sutherland's: kernel peak memory 82.6 GiB (default) and 98.8 GiB
-  (paranoid), 9 to 72 hours on one thread depending on settings, export 61,570,595,788 bytes. These
-  are for the kernel checks only; they do not include the build or the export step. The earlier
-  figures "about 150 GB RAM per kernel" and "about 4 hours each" (README, `RUN-ON-CLOUD.md`) are
-  not supported by them and should be treated as unconfirmed. `lean4lean` for the readable edition
-  needs 332 GB, but this fork does not run that edition.
+- **Sizing for step 4.** The notes' "about 150 GB of memory and roughly 4 hours each" for the
+  kernels is their own estimate ("scaled from the smoke test and uncertain by a factor of 2 to 3",
+  `NOTES.md`). The only full-size figures read are Sutherland's: kernel peak memory 82.6 GiB
+  (default) and 98.8 GiB (paranoid), 9 to 72 hours on one thread depending on settings, and 122 h
+  45 min for the whole `lake comparator` run. These are for the kernel checks only; they do not
+  include the build or the export step. `lean4lean` for the readable edition needs 332 GB, but this
+  fork does not run that edition.
+- **Step 3 sizing stands.** `NOTES.md` measures the export at 163 GB peak memory and 1 h 20 min on
+  one thread, with a 61.6 GB export. Sutherland's export is 61,570,595,788 bytes; the checksum on his
+  page is shown only as `5ea74b91…244e`, which matches the first and last digits of the checksum
+  recorded in `NOTES.md`.
 - **Same parameters.** Sutherland's original-proof runs use Lean 4.33.1 for the build and 4.36.0
   for judging, which is also this fork's plan. His Mathlib and export checksums can be compared
-  with ours if steps 2 and 3 ever finish: export size 61,570,595,788 bytes, sha256 `5ea74b91…244e`
-  as printed on his page (truncated there).
+  with ours if steps 2 and 3 ever finish.
 
 ## 8. Not checked
 
