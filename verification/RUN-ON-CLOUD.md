@@ -13,11 +13,25 @@ A standard cloud machine (4 cores, 15 GB RAM, about 59 GB of free disk) **can co
 | 1. Export the challenge | about 9 GB disk, under 4 GB RAM, 3 minutes | yes | yes |
 | 2. Build `Main` | about 110 GB of disk at least (measured extrapolation: 130 to 155 GB); the notes' machine needed 7 to 10 hours on 48 cores | 59 GB free in total | no |
 | 3. Export the solution | about 165 GB RAM and 65 GB disk (the export is 61.6 GB) | 15 GB RAM | no |
-| 4. `lake comparator` | about 150 GB RAM per kernel | 15 GB RAM | no |
+| 4. `lake comparator` | kernel checks peaked at 82.6 to 98.8 GiB in Sutherland's published runs (see below); the notes' own estimate was about 150 GB per kernel | 15 GB RAM | no |
 
 The RAM and step 3/4 figures are the notes' own, reported by others on large machines. They were
 not measured here, and this machine could not run those steps. The step 2 figures are partly
 measured; see below.
+
+**Step 4 sizing, corrected 2026-11-28.** The notes' step 4 figure ("about 150 GB of memory and
+roughly 4 hours each", `NOTES.md`) is their own estimate, "scaled from the smoke test and uncertain
+by a factor of 2 to 3". The only full-size figures read since are
+[Andrew Sutherland's published runs](https://math.mit.edu/~drew/grh/) of the original export
+(read on 2026-11-28, logs not re-read): Lean's default kernel peaked at 82.6 GiB and took 48 h on one
+thread (9 h with `MIMALLOC_GENERIC_COLLECT=1000000`); the paranoid kernel peaked at 98.8 GiB and
+took 72 h (10 h with that setting); `nanoda` took 27 min on 80 threads; and the whole `lake
+comparator` run took 122 h 45 min, mostly single-threaded kernel stages. The "4 hours each" figure is
+therefore not supported, and the memory figure is higher than what was observed there. These numbers
+cover the kernel checks only, not the build or the export. The step 3 figures (163 GB peak, 1 h 20 min,
+61.6 GB export) are measured in `NOTES.md` and are consistent with the export Sutherland reports
+(61,570,595,788 bytes, same visible sha256 prefix and suffix). The details and sources are in
+`verification/independent-checks-2026-11-28.md` once that file is merged.
 
 A run that stops in step 2, 3 or 4 is not a verification. Only a Comparator exit code of 0 after
 a complete run of steps 1 to 4 means the solution was accepted, and even that is limited by the
