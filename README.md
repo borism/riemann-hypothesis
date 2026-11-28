@@ -30,6 +30,8 @@ correct, and no result here shows that the Riemann Hypothesis claim holds or fai
 steps 2-4 has completed. Last updated 2026-11-24 (figures as of about 00:40Z). Tracking issue:
 [#1](https://github.com/borism/riemann-hypothesis/issues/1). Per-wave figures, events and sources
 are in [`verification/pool-results-2026-11-24.md`](verification/pool-results-2026-11-24.md).
+What others have published about checking the original proof, and the state of upstream as read on
+2026-11-28, is in [`verification/independent-checks-2026-11-28.md`](verification/independent-checks-2026-11-28.md).
 
 **Scope of the run.** The run checks upstream source commit `f1f6d654` (built as `f073285e`, which
 adds only `scripts/` and `verification/`), with Lean 4.33.1 for build and export, Lean 4.36.0 for
@@ -135,6 +137,10 @@ Nothing below is on `main`. #5 is stacked on #4 and #6 on #5; #12's base is the 
   `verification/RUN-ON-CLOUD.md` once #4 is merged.
 - **Extrapolations.** Step 3 and 4 figures come from smaller exports, not from the solution. The
   time left for step 2 assumes the recent VM rate.
+- **Step 3 and 4 sizing is unconfirmed.** The only full-size figures read are Sutherland's published
+  ones (kernel peak memory 82.6 to 98.8 GiB, 9 to 72 hours on one thread). They do not support the
+  "about 150 GB RAM per kernel, about 4 hours each" figures from the notes. See
+  [`independent-checks-2026-11-28.md`](verification/independent-checks-2026-11-28.md#7-what-this-does-and-does-not-change-for-this-fork).
 
 ### Spreading the work over machines (tried for step 2)
 
