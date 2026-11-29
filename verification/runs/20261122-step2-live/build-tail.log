@@ -1,18 +1,5 @@
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFramePrimeTangentCompatStatement.lean:74:63: Unused tactic linter: `exact GlobalTheory.HtGen.FlagPoint.pairDet_values` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFramePrimeTangentCompatStatement.lean:74:115: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.FlagPoint.pairDet_values <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49522/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalUnitAbsoluteValueCriterionStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalUnitAbsoluteValueCriterionStatement.lean:18:60: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalUnitAbsoluteValueCriterionStatement.lean:18:109: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalUnitAbsoluteValueCriterionStatement.lean:18:60: Unused tactic linter: `exact GlobalTheory.ShFam.Pad.w_mul_exp_cmp_iff` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -196,5 +183,18 @@ warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIn
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:95: Unused tactic linter: `(intros; apply GlobalTheory.SelfInterGrowth.main <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49536/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.AdelicNormNefPartialSumsStatement (2372s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:65: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:119: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:65: Unused tactic linter: `exact GlobalTheory.HtGen.exists_cover_nefOver_steps` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:119: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.exists_cover_nefOver_steps <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
