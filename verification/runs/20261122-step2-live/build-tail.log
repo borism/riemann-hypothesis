@@ -1,110 +1,65 @@
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:53: Unused tactic linter: `exact GlobalTheory.SelfInterGrowth.main` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreClosedSubvariety.lean:48:2: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:95: Unused tactic linter: `(intros; apply GlobalTheory.SelfInterGrowth.main <;> assumption)` does nothing
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49536/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.AdelicNormNefPartialSumsStatement (2372s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:65: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:119: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:65: Unused tactic linter: `exact GlobalTheory.HtGen.exists_cover_nefOver_steps` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefPartialSumsStatement.lean:12:119: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.exists_cover_nefOver_steps <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [49537/49552] Built Development.AbelianVarietyTheory.Definitions.Divisors.HypothesisBundleConversions (4759s)
-✔ [49538/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.CombinedMetrizedBundleNefAntitone (3589s)
-⚠ [49539/49559] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.CombinedMetrizedBundleNefAntitoneStatement (3076s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:63: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [63465/63480] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.GenericFibreClosedSubvarietyStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreClosedSubvarietyStatement.lean:10:82: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:115: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreClosedSubvarietyStatement.lean:10:153: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:63: Unused tactic linter: `exact GlobalTheory.HtNefCore.exists_cover_nefOver` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreClosedSubvarietyStatement.lean:10:82: Unused tactic linter: `exact GlobalTheory.FibreClosure.interNum_genericFibre_eq_interNumRed` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:115: Unused tactic linter: `(intros; apply GlobalTheory.HtNefCore.exists_cover_nefOver <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreClosedSubvarietyStatement.lean:10:153: Unused tactic linter: `(intros;
+  apply GlobalTheory.FibreClosure.interNum_genericFibre_eq_interNumRed <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49540/49559] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EncardSeminormBallMulLeConvexity
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:42:36: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:56:36: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:42:54: This simp argument is unused:
-  Finset.mem_filter
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [Finset.coe_filter, Set.mem_setOf_eq] at hp
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-✔ [49541/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaOfLatticeValueStatements (4216s)
-⚠ [49542/49560] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EncardSeminormBallMulLeConvexityStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:62: this tactic is never executed
+⚠ [63466/63480] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.RationalSectionDivisorPullbackGenericStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RationalSectionDivisorPullbackGenericStatement.lean:10:67: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:113: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RationalSectionDivisorPullbackGenericStatement.lean:10:123: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:62: Unused tactic linter: `exact GlobalTheory.VolBr.isBallFam_encard_mul_le` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RationalSectionDivisorPullbackGenericStatement.lean:10:67: Unused tactic linter: `exact GlobalTheory.MultPull.exists_isRatSec_pull_mult` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:113: Unused tactic linter: `(intros; apply GlobalTheory.VolBr.isBallFam_encard_mul_le <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RationalSectionDivisorPullbackGenericStatement.lean:10:123: Unused tactic linter: `(intros; apply GlobalTheory.MultPull.exists_isRatSec_pull_mult <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49543/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOverAntitoneComb (2583s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneComb.lean:46:23: `isDiscrete_iff_forall_exists_isOpen` has been deprecated: Use `isDiscrete_iff_forall_mem_exists_isOpen` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneComb.lean:40:0: automatically included section variable(s) unused in theorem `GlobalTheory.HtNef.map_genericPoint`:
-  [NumberField F]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField F] in theorem ...
+⚠ [63467/63480] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.GenericFibreIntersectionFormula
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:33:2: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [49546/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaOfLatticeValueStatementsStatement (4601s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatementsStatement.lean:13:55: this tactic is never executed
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatementsStatement.lean:13:99: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:61:4: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatementsStatement.lean:13:55: Unused tactic linter: `exact GlobalTheory.JoinFun.joinOut_of_lat` does nothing
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatementsStatement.lean:13:99: Unused tactic linter: `(intros; apply GlobalTheory.JoinFun.joinOut_of_lat <;> assumption)` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:66:4: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49547/49560] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EventuallyLogNcardSeminormBallOneGeStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLogNcardSeminormBallOneGeStatement.lean:7:71: this tactic is never executed
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLogNcardSeminormBallOneGeStatement.lean:7:131: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLogNcardSeminormBallOneGeStatement.lean:7:71: Unused tactic linter: `exact GlobalTheory.VolBr.log_ncard_ball_one_eventually_ge` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLogNcardSeminormBallOneGeStatement.lean:7:131: Unused tactic linter: `(intros; apply GlobalTheory.VolBr.log_ncard_ball_one_eventually_ge <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49548/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOverAntitoneCombStatement (3389s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneCombStatement.lean:12:56: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneCombStatement.lean:12:101: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneCombStatement.lean:12:56: Unused tactic linter: `exact GlobalTheory.HtNef.nefOver_comb_root` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneCombStatement.lean:12:101: Unused tactic linter: `(intros; apply GlobalTheory.HtNef.nefOver_comb_root <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49550/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.InducedModelDominantCurveRestriction (2599s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/InducedModelDominantCurveRestriction.lean:161:2: Try this: 
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:70:4: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -112,89 +67,134 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/InducedModelDominantCurveRestriction.lean:317:42: This simp argument is unused:
-  Finset.prod_inv_distrib
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:71:4: Try this: 
+  haveI̵
 
-Hint: Omit it from the simp argument list.
-  [apply] simp only [genAt, Units.val_inv_eq_inv_val, Units.val_pow_eq_pow_val, Units.val_zpow_eq_zpow_val,
-    Units.coe_prod, inv_pow, inv_zpow']
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [49551/49562] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogCardSmallSectionsGeOfShiftNefStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LogCardSmallSectionsGeOfShiftNefStatement.lean:13:73: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:72:4: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LogCardSmallSectionsGeOfShiftNefStatement.lean:13:135: this tactic is never executed
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LogCardSmallSectionsGeOfShiftNefStatement.lean:13:73: Unused tactic linter: `exact GlobalTheory.VolBr.log_ncard_ball_one_ge_of_shift_nef` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormula.lean:73:4: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LogCardSmallSectionsGeOfShiftNefStatement.lean:13:135: Unused tactic linter: `(intros;
-  apply GlobalTheory.VolBr.log_ncard_ball_one_ge_of_shift_nef <;> assumption)` does nothing
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49552/49562] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.QuotientJetsFderivDetNeZero
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZero.lean:90:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-✔ [49553/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaOfJetIntegralityAlgebra (3313s)
-⚠ [49554/49562] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.QuotientJetsFderivDetNeZeroStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZeroStatement.lean:11:54: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [63468/63480] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.GenericFibreIntersectionFormulaStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormulaStatement.lean:10:74: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZeroStatement.lean:11:97: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormulaStatement.lean:10:137: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZeroStatement.lean:11:54: Unused tactic linter: `exact GlobalTheory.quot_jets_det_ne_zero` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormulaStatement.lean:10:74: Unused tactic linter: `exact GlobalTheory.GenFibreDegree.degree_genericFibre_ratSec` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZeroStatement.lean:11:97: Unused tactic linter: `(intros; apply GlobalTheory.quot_jets_det_ne_zero <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GenericFibreIntersectionFormulaStatement.lean:10:137: Unused tactic linter: `(intros;
+  apply GlobalTheory.GenFibreDegree.degree_genericFibre_ratSec <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [49555/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOnFiniteFieldFibresPowTens (2977s)
-⚠ [49556/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement (4649s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:58: this tactic is never executed
+⚠ [63470/63482] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithmeticVarietyGenericFibre
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithmeticVarietyGenericFibre.lean:59:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithmeticVarietyGenericFibre.lean:92:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [63471/63482] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsAmpleTensorOfNefFibresAmple
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:40:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:45:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:47:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:51:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:55:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmple.lean:68:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [63472/63482] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsAmpleTensorOfNefFibresAmpleStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmpleStatement.lean:11:70: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:105: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmpleStatement.lean:11:129: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:58: Unused tactic linter: `exact GlobalTheory.JoinFun.joinOut_of_jetInt` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmpleStatement.lean:11:70: Unused tactic linter: `exact GlobalTheory.AmpleNefFibZ.isAmpleLB_tens_of_nefFib` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:105: Unused tactic linter: `(intros; apply GlobalTheory.JoinFun.joinOut_of_jetInt <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsAmpleTensorOfNefFibresAmpleStatement.lean:11:129: Unused tactic linter: `(intros; apply GlobalTheory.AmpleNefFibZ.isAmpleLB_tens_of_nefFib <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49557/49566] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOnFiniteFieldFibresPowTensStatement (3042s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:59: this tactic is never executed
+⚠ [63474/63482] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlobalGenerationAmplePairMultiplesStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGlobalGenerationAmplePairMultiplesStatement.lean:11:64: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:107: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGlobalGenerationAmplePairMultiplesStatement.lean:11:117: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:59: Unused tactic linter: `exact GlobalTheory.NefFibTens.nefFib_pow_tens` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGlobalGenerationAmplePairMultiplesStatement.lean:11:64: Unused tactic linter: `exact GlobalTheory.HSNef.AmpleGen.exists_genAt_mul` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:107: Unused tactic linter: `(intros; apply GlobalTheory.NefFibTens.nefFib_pow_tens <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGlobalGenerationAmplePairMultiplesStatement.lean:11:117: Unused tactic linter: `(intros; apply GlobalTheory.HSNef.AmpleGen.exists_genAt_mul <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49558/49566] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.LeviAtWeightAddNsmulLargeOnCompact
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviAtWeightAddNsmulLargeOnCompact.lean:81:13: This simp argument is unused:
-  PiLp.toLp_apply
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [WithLp.ofLp_toLp] at hc'
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviAtWeightAddNsmulLargeOnCompact.lean:81:30: This simp argument is unused:
-  WithLp.ofLp_toLp
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [PiLp.toLp_apply] at hc'
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [63475/63486] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMetricShiftIsNefPowTensAmple (3682s)
