@@ -1,200 +1,200 @@
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/PsiCoordOfIsPullDegId.lean:155:8: Overlapping instance parameters in `exists_equiv_psiCoord`:
-
-⚠️ `[IsDomain R]` and `[IsLocalRing R]` each imply `[Nontrivial R]`.
-💡️ Of these, `[IsDomain R]` and `[IsLocalRing R]` may be removed.
-
-Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-⚠ [42495/42528] Replayed Development.AbelianVarietyTheory.Proofs.UnitaryExistence.DegenerationDataCoordsNeZeroLatticesIsomorphicStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/DegenerationDataCoordsNeZeroLatticesIsomorphicStatement.lean:15:71: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/DegenerationDataCoordsNeZeroLatticesIsomorphicStatement.lean:15:131: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/DegenerationDataCoordsNeZeroLatticesIsomorphicStatement.lean:15:71: Unused tactic linter: `exact GlobalTheory.DatUniq.coord_ne_zero_and_exists_equiv` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelUniqueOfIrreducibleStatement.lean:10:58: Unused tactic linter: `exact GlobalTheory.GLp.OneLabel.label_unique` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/DegenerationDataCoordsNeZeroLatticesIsomorphicStatement.lean:15:131: Unused tactic linter: `(intros; apply GlobalTheory.DatUniq.coord_ne_zero_and_exists_equiv <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelUniqueOfIrreducibleStatement.lean:10:105: Unused tactic linter: `(intros; apply GlobalTheory.GLp.OneLabel.label_unique <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [42496/42528] Replayed Development.AbelianVarietyTheory.Proofs.UnitaryExistence.PeriodFormAdditiveBalancedPosDefBoundedRank
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/PeriodFormAdditiveBalancedPosDefBoundedRank.lean:28:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/PeriodFormAdditiveBalancedPosDefBoundedRank.lean:35:29: `IsUltrametricDist.exists_norm_finset_sum_le_of_nonempty` has been deprecated: Use `IsUltrametricDist.exists_norm_finsetSum_le_of_nonempty` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/UnitaryExistence/PeriodFormAdditiveBalancedPosDefBoundedRank.lean:57:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-⚠ [42499/42528] Replayed Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ExistsUnitOfNorm
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ExistsUnitOfNorm.lean:130:0: automatically included section variable(s) unused in theorem `GlobalTheory.LocM.Per.toStk_map`:
-  [IsDomain R]
+⚠ [43679/43692] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LabelOfParabolicVector
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:20:0: automatically included section variable(s) unused in theorem `GlobalTheory.GLp.ParLabel.eq_sum_single`:
+  [Group G]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsDomain R] in theorem ...
+  omit [Group G] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ExistsUnitOfNorm.lean:199:0: automatically included section variable(s) unused in theorem `GlobalTheory.LocM.Per.cT_left`:
-  [IsDomain V]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsDomain V] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ExistsUnitOfNorm.lean:201:67: This simp argument is unused:
-  ptK
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:22:33: This simp argument is unused:
+  Finsupp.single_apply
 
 Hint: Omit it from the simp argument list.
-  [apply] simp
+  [apply] simp [MonoidAlgebra.coeff_sum]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ExistsUnitOfNorm.lean:203:0: automatically included section variable(s) unused in theorem `GlobalTheory.LocM.Per.zero_left`:
-  [IsDomain V]
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:65:0: automatically included section variable(s) unused in theorem `GlobalTheory.GLp.ParLabel.push_mul`:
+  [Fintype G]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsDomain V] in theorem ...
+  omit [Fintype G] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ExistsUnitOfNorm.lean:509:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [42502/42528] Replayed ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.IsoUniqueOfRig
-warning: src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/IsoUniqueOfRig.lean:75:15: This simp argument is unused:
-  id_eq
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [LB.linCombIso, Fintype.prod_unique, zpow_one] at E
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/IsoUniqueOfRig.lean:75:37: This simp argument is unused:
-  Fintype.prod_unique
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [id_eq, LB.linCombIso, zpow_one] at E
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [42503/42528] Replayed ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.OverExtOfPoints
-warning: src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/OverExtOfPoints.lean:41:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [42509/42528] Replayed Formalism.SharpRestriction.Divisibility.LocalNonemptiness.WeightFamilies
-warning: src/Formalism/SharpRestriction/Divisibility/LocalNonemptiness/WeightFamilies.lean:22:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Formalism/SharpRestriction/Divisibility/LocalNonemptiness/WeightFamilies.lean:23:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Formalism/SharpRestriction/Divisibility/LocalNonemptiness/WeightFamilies.lean:24:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Formalism/SharpRestriction/Divisibility/LocalNonemptiness/WeightFamilies.lean:34:16: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-warning: src/Formalism/SharpRestriction/Divisibility/LocalNonemptiness/WeightFamilies.lean:41:14: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-⚠ [42513/42528] Replayed Development.AbelianVarietyTheory.Proofs.FoundationProofs.PointGlobalSectionsNeBot
-warning: src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/PointGlobalSectionsNeBot.lean:30:8: automatically included section variable(s) unused in theorem `GlobalTheory.PointGeometry.AdelicLine.of_inf`:
-  [NumberField F]
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:74:42: `Finsupp.finset_sum_apply` has been deprecated: Use `Finsupp.finsetSum_apply` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:139:0: automatically included section variable(s) unused in theorem `GlobalTheory.GLp.ParLabel.sp_inj`:
+  [Fact (Nat.Prime g)]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField F] in theorem ...
+  omit [Fact (Nat.Prime g)] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/PointGlobalSectionsNeBot.lean:34:0: automatically included section variable(s) unused in theorem `GlobalTheory.PointGeometry.AdelicLine.of_fin`:
-  [NumberField F]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField F] in theorem ...
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:170:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [42514/42528] Replayed Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsFramesNormAtEqNorm
-warning: src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsFramesNormAtEqNorm.lean:10:203: Variable name `L` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _L
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [42515/42528] Replayed Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsProvisionalDivX
-warning: src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsProvisionalDivX.lean:251:23: Variable name `p` is not explicitly referenced.
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:237:8: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:243:11: Variable name `p` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _p
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [42516/42528] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.VarietyWithModels
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/VarietyWithModels.lean:212:340: Variable name `hG` is not explicitly referenced.
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LabelOfParabolicVector.lean:243:13: Variable name `q` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hG
+  [apply] _q
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/VarietyWithModels.lean:212:357: Variable name `hL` is not explicitly referenced.
+⚠ [43686/43708] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SeriesIdempotentMulOfMapsToParabolicInductionStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesIdempotentMulOfMapsToParabolicInductionStatement.lean:9:65: this tactic is never executed
 
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hL
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesIdempotentMulOfMapsToParabolicInductionStatement.lean:9:119: this tactic is never executed
 
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [42518/42528] Replayed Development.AbelianVarietyTheory.BlockTheory.DivisorBase.GenericFiniteMaps
-warning: src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/GenericFiniteMaps.lean:166:2: Try this: 
-  letI̵
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesIdempotentMulOfMapsToParabolicInductionStatement.lean:9:65: Unused tactic linter: `exact GlobalTheory.SerSys.Prod.series_of_mapsToProd` does nothing
 
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesIdempotentMulOfMapsToParabolicInductionStatement.lean:9:119: Unused tactic linter: `(intros; apply GlobalTheory.SerSys.Prod.series_of_mapsToProd <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [43688/43708] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SeriesEqProdOfParabolicInductionChainStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesEqProdOfParabolicInductionChainStatement.lean:9:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesEqProdOfParabolicInductionChainStatement.lean:9:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesEqProdOfParabolicInductionChainStatement.lean:9:57: Unused tactic linter: `exact GlobalTheory.SerSys.has_prod_of_inInd` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SeriesEqProdOfParabolicInductionChainStatement.lean:9:103: Unused tactic linter: `(intros; apply GlobalTheory.SerSys.has_prod_of_inInd <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [43692/43708] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ValApplySubLtOne
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:39:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:99:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:148:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [42519/42528] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneCompOfIsGrpPullback
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OneCompOfIsGrpPullback.lean:36:71: This simp argument is unused:
-  pullback.lift_fst_assoc
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:149:2: Try this: 
+  haveI̵
 
-Hint: Omit it from the simp argument list.
-  [apply] simp only [sqMap, pullback.map, Category.assoc, pullback.lift_fst]
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OneCompOfIsGrpPullback.lean:41:71: This simp argument is unused:
-  pullback.lift_snd_assoc
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:182:2: Try this: 
+  haveI̵
 
-Hint: Omit it from the simp argument list.
-  [apply] simp only [sqMap, pullback.map, Category.assoc, pullback.lift_snd]
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [42521/42528] Replayed Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.SecondChernDegreeVanishesTrueSurfaces
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/SecondChernDegreeVanishesTrueSurfaces.lean:127:2: Try this: 
-  letI̵
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:243:2: Try this: 
+  haveI̵
 
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:252:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:253:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:323:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:326:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:329:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ValApplySubLtOne.lean:357:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [43694/43708] Replayed Development.AbelianVarietyTheory.BlockTheory.NonGaloisCusps.RepresentationOverSumChar
+warning: src/Development/AbelianVarietyTheory/BlockTheory/NonGaloisCusps/RepresentationOverSumChar.lean:134:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [43695/43708] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.T2SpaceCoefficientRing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/T2SpaceCoefficientRing.lean:69:0: automatically included section variable(s) unused in theorem `GlobalTheory.ComplementCompare.fracRep_eq`:
+  [IsDomain O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/T2SpaceCoefficientRing.lean:89:0: automatically included section variable(s) unused in theorem `GlobalTheory.ComplementCompare.trace_repOver`:
+  [IsDomain O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/T2SpaceCoefficientRing.lean:183:56: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [43696/43708] Replayed Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.IsRhoPtOfSplitting
+warning: src/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/IsRhoPtOfSplitting.lean:261:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/IsRhoPtOfSplitting.lean:262:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [43697/43708] Replayed Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.NotFiniteIntegralClosure
+warning: src/Development/AbelianVarietyTheory/Counterexamples/DegenerateExamples/NotFiniteIntegralClosure.lean:53:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
