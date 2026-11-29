@@ -1,86 +1,11 @@
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsFormalBranchesOfSeparableReductionStatement.lean:6:111: Unused tactic linter: `(intros; apply GlobalTheory.branches_of_unramified_point <;> assumption)` does nothing
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63539/63559] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPrimitiveMonicSeparableSpecializationStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPrimitiveMonicSeparableSpecializationStatement.lean:6:91: this tactic is never executed
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPrimitiveMonicSeparableSpecializationStatement.lean:6:171: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPrimitiveMonicSeparableSpecializationStatement.lean:6:91: Unused tactic linter: `exact GlobalTheory.PrimTransc.exists_primitive_monic_separable_specialization` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPrimitiveMonicSeparableSpecializationStatement.lean:6:171: Unused tactic linter: `(intros;
-  apply GlobalTheory.PrimTransc.exists_primitive_monic_separable_specialization <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63541/63559] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.LinearIndependentOfDistinctValuationLikeStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinearIndependentOfDistinctValuationLikeStatement.lean:6:76: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinearIndependentOfDistinctValuationLikeStatement.lean:6:141: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinearIndependentOfDistinctValuationLikeStatement.lean:6:76: Unused tactic linter: `exact GlobalTheory.linearIndependent_of_distinct_valuationLike` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinearIndependentOfDistinctValuationLikeStatement.lean:6:141: Unused tactic linter: `(intros;
-  apply GlobalTheory.linearIndependent_of_distinct_valuationLike <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63543/63559] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankLeCardValuesStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankLeCardValuesStatement.lean:6:55: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankLeCardValuesStatement.lean:6:99: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankLeCardValuesStatement.lean:6:55: Unused tactic linter: `exact GlobalTheory.finrank_le_card_values` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankLeCardValuesStatement.lean:6:99: Unused tactic linter: `(intros; apply GlobalTheory.finrank_le_card_values <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63545/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankMulPowLeFinrankOfPowerSeries
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeries.lean:148:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeries.lean:157:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeries.lean:211:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-⚠ [63546/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankMulPowLeFinrankOfPowerSeriesStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeriesStatement.lean:6:74: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeriesStatement.lean:6:137: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeriesStatement.lean:6:74: Unused tactic linter: `exact GlobalTheory.finrank_mul_pow_le_finrank_of_powerSeries` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinrankMulPowLeFinrankOfPowerSeriesStatement.lean:6:137: Unused tactic linter: `(intros;
-  apply GlobalTheory.finrank_mul_pow_le_finrank_of_powerSeries <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63547/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ManyIndependentProductsInFunctionField
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionField.lean:29:2: Try this: 
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/WeilDeligneParamAboveLIndependentLocalEmbedding.lean:335:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -88,7 +13,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionField.lean:55:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/WeilDeligneParamAboveLIndependentLocalEmbedding.lean:336:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -96,7 +21,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionField.lean:56:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/WeilDeligneParamAboveLIndependentLocalEmbedding.lean:397:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -104,7 +29,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionField.lean:60:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/WeilDeligneParamAboveLIndependentLocalEmbedding.lean:398:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -112,7 +37,16 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionField.lean:61:2: Try this: 
+⚠ [66210/66230] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.AlgebraicCharacters.ChCoef
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChCoef.lean:15:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChCoef.lean:16:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -120,47 +54,134 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [63548/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.BoxMonomialFamilyProdMemNormBallOfExponentLtStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BoxMonomialFamilyProdMemNormBallOfExponentLtStatement.lean:11:58: this tactic is never executed
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChCoef.lean:98:2: Try this: 
+  letI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BoxMonomialFamilyProdMemNormBallOfExponentLtStatement.lean:11:105: this tactic is never executed
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BoxMonomialFamilyProdMemNormBallOfExponentLtStatement.lean:11:58: Unused tactic linter: `exact GlobalTheory.HSNef.BoxProd.prod_mem_Bl` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChCoef.lean:126:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BoxMonomialFamilyProdMemNormBallOfExponentLtStatement.lean:11:105: Unused tactic linter: `(intros; apply GlobalTheory.HSNef.BoxProd.prod_mem_Bl <;> assumption)` does nothing
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63549/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsTranscendenceBasisFunctionFieldArithmeticVarieStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsTranscendenceBasisFunctionFieldArithmeticVarieStatement.lean:11:78: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChCoef.lean:127:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsTranscendenceBasisFunctionFieldArithmeticVarieStatement.lean:11:145: this tactic is never executed
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsTranscendenceBasisFunctionFieldArithmeticVarieStatement.lean:11:78: Unused tactic linter: `exact GlobalTheory.ArithTrdeg.isTranscendenceBasis_functionField` does nothing
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66213/66230] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.AlgebraicCharacters.EmbOrbitAlt
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:57:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsTranscendenceBasisFunctionFieldArithmeticVarieStatement.lean:11:145: Unused tactic linter: `(intros;
-  apply GlobalTheory.ArithTrdeg.isTranscendenceBasis_functionField <;> assumption)` does nothing
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [63550/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.HeightAddMulGeometricDegreeNonnegOfSmallSection
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSection.lean:19:0: automatically included section variable(s) unused in theorem `GlobalTheory.HSNef.nsq_pow_addFn_const`:
-  [AlgebraicGeometry.IsIntegral X]
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:58:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:59:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:60:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:61:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:64:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:65:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:86:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:88:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:93:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66214/66230] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WeilGroupRestriction
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:17:0: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.comap_eq_of_isPlaceOver`:
+  [NumberField K]
+  [NumberField L]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [AlgebraicGeometry.IsIntegral X] in theorem ...
+  omit [NumberField K] [NumberField L] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSection.lean:30:0: automatically included section variable(s) unused in theorem `GlobalTheory.HSNef.isometric_pull_id`:
-  [AlgebraicGeometry.IsIntegral X]
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:40:8: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.resG_apply`:
+  [NumberField K]
+  [NumberField L]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [AlgebraicGeometry.IsIntegral X] in theorem ...
+  omit [NumberField K] [NumberField L] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSection.lean:115:4: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:68:0: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.resG_mem_Dec`:
+  [NumberField K]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:114:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -168,33 +189,12 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [63551/63567] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement.lean:11:77: this tactic is never executed
+⚠ [66226/66245] Replayed Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.IsCrIff
+warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/IsCrIff.lean:10:2: Try this: 
+  haveI̵
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement.lean:11:143: this tactic is never executed
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement.lean:11:77: Unused tactic linter: `exact GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement.lean:11:143: Unused tactic linter: `(intros;
-  apply GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [63552/63569] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmallSectionsLowerBoundAmpleMinusTwist (940s)
-⚠ [63553/63569] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ManyIndependentProductsInFunctionFieldStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionFieldStatement.lean:6:76: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionFieldStatement.lean:6:141: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionFieldStatement.lean:6:76: Unused tactic linter: `exact GlobalTheory.many_independent_products_in_function_field` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ManyIndependentProductsInFunctionFieldStatement.lean:6:141: Unused tactic linter: `(intros;
-  apply GlobalTheory.many_independent_products_in_function_field <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [63554/63569] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermLineBundleIsNefTens (937s)
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
