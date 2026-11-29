@@ -1,31 +1,3 @@
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DeterminantPerturbationBoundStatement.lean:12:117: Unused tactic linter: `(intros; apply GlobalTheory.det_sub_lt_of_close_on_unitBall <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49517/49535] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.TangentBasisTorsionCountStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentBasisTorsionCountStatement.lean:12:65: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentBasisTorsionCountStatement.lean:12:119: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentBasisTorsionCountStatement.lean:12:65: Unused tactic linter: `exact GlobalTheory.HtGen.PointDet.pairDet_htLattice` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentBasisTorsionCountStatement.lean:12:119: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.PointDet.pairDet_htLattice <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49520/49539] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FlagFrameCoverTangentCompat
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFrameCoverTangentCompat.lean:40:0: automatically included section variable(s) unused in theorem `GlobalTheory.HtGen.CoverChart.stalk_eq`:
-  [NumberField F]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField F] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [49521/49539] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FlagFramePrimeTangentCompatStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFramePrimeTangentCompatStatement.lean:74:63: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFramePrimeTangentCompatStatement.lean:74:115: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFramePrimeTangentCompatStatement.lean:74:63: Unused tactic linter: `exact GlobalTheory.HtGen.FlagPoint.pairDet_values` does nothing
@@ -198,3 +170,31 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [49531/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.AdelicNormNefPartialSums (2999s)
+⚠ [49532/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOfSurjectivePullbackNefStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:59: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:59: Unused tactic linter: `exact GlobalTheory.NefDescent.nefOver_of_pull` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:107: Unused tactic linter: `(intros; apply GlobalTheory.NefDescent.nefOver_of_pull <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [49534/49552] Built Development.AbelianVarietyTheory.Definitions.GlobalTwisting.BhattScholzeCrystallineLattices (3864s)
+⚠ [49535/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.TendstoSelfIntersectionPowTensorDivPowStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:53: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:95: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:53: Unused tactic linter: `exact GlobalTheory.SelfInterGrowth.main` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:95: Unused tactic linter: `(intros; apply GlobalTheory.SelfInterGrowth.main <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
