@@ -1,7 +1,6 @@
-But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIntFrBelow.lean:77:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:96:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -9,7 +8,21 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIntFrBelow.lean:97:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:97:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:77:0: automatically included section variable(s) unused in theorem `GlobalTheory.DetHT.FlagNorm.exists_point`:
+  [NumberField F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:234:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -17,7 +30,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIntFrBelow.lean:98:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:254:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -25,9 +38,15 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-✔ [49170/49184] Built Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ParMem (3227s)
-⚠ [49171/49186] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.CoveringHypAnyLevel (2614s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:49:4: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:262:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHolds.lean:278:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -35,7 +54,61 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:50:4: Try this: 
+⚠ [49489/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoverFunctionFieldEmbeddingStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCoverFunctionFieldEmbeddingStatement.lean:10:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCoverFunctionFieldEmbeddingStatement.lean:10:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCoverFunctionFieldEmbeddingStatement.lean:10:62: Unused tactic linter: `exact GlobalTheory.Mean4O.NormCover.exists_cover` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCoverFunctionFieldEmbeddingStatement.lean:10:113: Unused tactic linter: `(intros; apply GlobalTheory.Mean4O.NormCover.exists_cover <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49490/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.RegularSectionOpenCoverStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularSectionOpenCoverStatement.lean:12:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularSectionOpenCoverStatement.lean:12:115: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularSectionOpenCoverStatement.lean:12:63: Unused tactic linter: `exact GlobalTheory.HtGenCurve.nefOver_of_localGen` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularSectionOpenCoverStatement.lean:12:115: Unused tactic linter: `(intros; apply GlobalTheory.HtGenCurve.nefOver_of_localGen <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49492/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FlagStatementHoldsStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHoldsStatement.lean:7:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHoldsStatement.lean:7:109: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHoldsStatement.lean:7:60: Unused tactic linter: `exact GlobalTheory.DetHT.FlagNorm.flagSt_holds` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagStatementHoldsStatement.lean:7:109: Unused tactic linter: `(intros; apply GlobalTheory.DetHT.FlagNorm.flagSt_holds <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49493/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.CoverRefinementExists
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExists.lean:22:0: automatically included section variable(s) unused in theorem `GlobalTheory.HtGen.SplitCover.map_genericPoint`:
+  [NumberField F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExists.lean:91:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExists.lean:97:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -43,7 +116,65 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:61:4: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExists.lean:100:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [49494/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPointClosureExtensionStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointClosureExtensionStatement.lean:12:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointClosureExtensionStatement.lean:12:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointClosureExtensionStatement.lean:12:57: Unused tactic linter: `exact GlobalTheory.HtGen.IntPt.exists_intPt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointClosureExtensionStatement.lean:12:103: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.IntPt.exists_intPt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [49496/49511] Built Development.AbelianVarietyTheory.Definitions.GlobalTwisting.JacquetShalikaRigidity (4392s)
+⚠ [49497/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.CoverRefinementExistsStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExistsStatement.lean:12:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExistsStatement.lean:12:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExistsStatement.lean:12:62: Unused tactic linter: `exact GlobalTheory.HtGen.SplitCover.exists_cover` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoverRefinementExistsStatement.lean:12:113: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.SplitCover.exists_cover <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49498/49511] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPointPlaceConditionStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointPlaceConditionStatement.lean:12:76: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointPlaceConditionStatement.lean:12:141: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointPlaceConditionStatement.lean:12:76: Unused tactic linter: `exact GlobalTheory.HtGen.RegOver.regAt_of_integral_values_over` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralPointPlaceConditionStatement.lean:12:141: Unused tactic linter: `(intros;
+  apply GlobalTheory.HtGen.RegOver.regAt_of_integral_values_over <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49499/49513] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.AdelicNormNefIndicators (3424s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefIndicators.lean:99:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefIndicators.lean:110:4: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -51,92 +182,15 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:76:4: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:146:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:147:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:191:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:193:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:194:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoveringHypAnyLevel.lean:199:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-✔ [49172/49186] Built Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.Brauer (3317s)
-✔ [49173/49187] Built Development.AbelianVarietyTheory.Definitions.GlobalTwisting.DiscreteSeriesCoefficientsCuspidal (3647s)
-⚠ [49174/49187] Replayed Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.HomAppHomOfRestrictImage
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:51:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:57:76: This simp argument is unused:
-  Finset.sum_apply
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNefIndicators.lean:113:15: This simp argument is unused:
+  Scheme.Hom.comp_apply
 
 Hint: Omit it from the simp argument list.
-  [apply] simp only [LinearMap.comp_apply, LinearMap.sum_apply, LinearMap.pi_apply, map_sum, homEval_apply,
-    LinearMap.proj_apply, LinearMap.id_apply, homApp_homIns, resM_self]
+  [apply] simp only at this
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:153:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:194:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:195:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:196:2: Try this: 
+⚠ [49500/49513] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOverOfGenerated
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverOfGenerated.lean:52:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -144,57 +198,3 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:197:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:198:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:199:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:206:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:207:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:208:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/HomAppHomOfRestrictImage.lean:333:25: Variable name `x` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _x
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
