@@ -1,48 +1,3 @@
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalUnitAbsoluteValueCriterionStatement.lean:18:60: Unused tactic linter: `exact GlobalTheory.ShFam.Pad.w_mul_exp_cmp_iff` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalUnitAbsoluteValueCriterionStatement.lean:18:109: Unused tactic linter: `(intros; apply GlobalTheory.ShFam.Pad.w_mul_exp_cmp_iff <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49523/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.FlagFrameCoverTangentCompatStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFrameCoverTangentCompatStatement.lean:18:64: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFrameCoverTangentCompatStatement.lean:18:117: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFrameCoverTangentCompatStatement.lean:18:64: Unused tactic linter: `exact GlobalTheory.HtGen.CoverChart.pairDet_div_eq` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagFrameCoverTangentCompatStatement.lean:18:117: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.CoverChart.pairDet_div_eq <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49524/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCharTangentFamily
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionCharTangentFamily.lean:37:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [49525/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCharTangentFamilyStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionCharTangentFamilyStatement.lean:12:51: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionCharTangentFamilyStatement.lean:12:91: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionCharTangentFamilyStatement.lean:12:51: Unused tactic linter: `exact GlobalTheory.HtGen.genOver_flag` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionCharTangentFamilyStatement.lean:12:91: Unused tactic linter: `(intros; apply GlobalTheory.HtGen.genOver_flag <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [49527/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefCombinationOfPartialIndicatorsStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefCombinationOfPartialIndicatorsStatement.lean:12:67: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefCombinationOfPartialIndicatorsStatement.lean:12:123: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
@@ -198,3 +153,48 @@ warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicNormNef
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 ✔ [49537/49552] Built Development.AbelianVarietyTheory.Definitions.Divisors.HypothesisBundleConversions (4759s)
 ✔ [49538/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.CombinedMetrizedBundleNefAntitone (3589s)
+⚠ [49539/49559] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.CombinedMetrizedBundleNefAntitoneStatement (3076s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:115: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:63: Unused tactic linter: `exact GlobalTheory.HtNefCore.exists_cover_nefOver` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CombinedMetrizedBundleNefAntitoneStatement.lean:12:115: Unused tactic linter: `(intros; apply GlobalTheory.HtNefCore.exists_cover_nefOver <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49540/49559] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EncardSeminormBallMulLeConvexity
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:42:36: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:56:36: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexity.lean:42:54: This simp argument is unused:
+  Finset.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.coe_filter, Set.mem_setOf_eq] at hp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [49541/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaOfLatticeValueStatements (4216s)
+⚠ [49542/49560] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EncardSeminormBallMulLeConvexityStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:62: Unused tactic linter: `exact GlobalTheory.VolBr.isBallFam_encard_mul_le` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EncardSeminormBallMulLeConvexityStatement.lean:7:113: Unused tactic linter: `(intros; apply GlobalTheory.VolBr.isBallFam_encard_mul_le <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49543/49560] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOverAntitoneComb (2583s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneComb.lean:46:23: `isDiscrete_iff_forall_exists_isOpen` has been deprecated: Use `isDiscrete_iff_forall_mem_exists_isOpen` instead
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOverAntitoneComb.lean:40:0: automatically included section variable(s) unused in theorem `GlobalTheory.HtNef.map_genericPoint`:
+  [NumberField F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
