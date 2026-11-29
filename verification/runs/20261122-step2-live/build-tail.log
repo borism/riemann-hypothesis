@@ -1,45 +1,3 @@
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNef.lean:35:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNef.lean:71:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-✔ [49531/49552] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.AdelicNormNefPartialSums (2999s)
-⚠ [49532/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOfSurjectivePullbackNefStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:59: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:107: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:59: Unused tactic linter: `exact GlobalTheory.NefDescent.nefOver_of_pull` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOfSurjectivePullbackNefStatement.lean:8:107: Unused tactic linter: `(intros; apply GlobalTheory.NefDescent.nefOver_of_pull <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [49534/49552] Built Development.AbelianVarietyTheory.Definitions.GlobalTwisting.BhattScholzeCrystallineLattices (3864s)
-⚠ [49535/49552] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.TendstoSelfIntersectionPowTensorDivPowStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:53: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:95: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TendstoSelfIntersectionPowTensorDivPowStatement.lean:13:53: Unused tactic linter: `exact GlobalTheory.SelfInterGrowth.main` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -198,3 +156,45 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/QuotientJetsFderivDetNeZeroStatement.lean:11:97: Unused tactic linter: `(intros; apply GlobalTheory.quot_jets_det_ne_zero <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [49555/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOnFiniteFieldFibresPowTens (2977s)
+⚠ [49556/49562] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement (4649s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:105: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:58: Unused tactic linter: `exact GlobalTheory.JoinFun.joinOut_of_jetInt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaStatementsOfJetIntegralityAlgebraStatement.lean:13:105: Unused tactic linter: `(intros; apply GlobalTheory.JoinFun.joinOut_of_jetInt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49557/49566] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefOnFiniteFieldFibresPowTensStatement (3042s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:59: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:59: Unused tactic linter: `exact GlobalTheory.NefFibTens.nefFib_pow_tens` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefOnFiniteFieldFibresPowTensStatement.lean:13:107: Unused tactic linter: `(intros; apply GlobalTheory.NefFibTens.nefFib_pow_tens <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [49558/49566] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.LeviAtWeightAddNsmulLargeOnCompact
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviAtWeightAddNsmulLargeOnCompact.lean:81:13: This simp argument is unused:
+  PiLp.toLp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [WithLp.ofLp_toLp] at hc'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviAtWeightAddNsmulLargeOnCompact.lean:81:30: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PiLp.toLp_apply] at hc'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
