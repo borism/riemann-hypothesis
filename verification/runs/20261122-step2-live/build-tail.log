@@ -1,200 +1,200 @@
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/OpOfFinsetSum.lean:50:12: This simp argument is unused:
-  Submodule.coe_sum
-
-Hint: Omit it from the simp argument list.
-  [apply] simp [LinearMap.sum_apply]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [161584/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.CountGen
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/CountGen.lean:34:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-⚠ [161585/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsAlgebraicModularFormMulArchInvariant
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicModularFormMulArchInvariant.lean:28:8: Unused tactic linter: `change RU E n a (RU E n b ψ) = ψ` does nothing
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/SegmentSumNoMonodromyLengthOneStatement.lean:22:109: Unused tactic linter: `(intros; apply GlobalTheory.SegSumOne.segSum_of_mono0 <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161586/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsAlgebraicModularFormMulArchInvariantStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicModularFormMulArchInvariantStatement.lean:13:61: this tactic is never executed
+⚠ [161683/161690] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.UnlinkedLengthOneSegmentsFirstTermsNotNuTwistStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/UnlinkedLengthOneSegmentsFirstTermsNotNuTwistStatement.lean:23:74: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicModularFormMulArchInvariantStatement.lean:13:111: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/UnlinkedLengthOneSegmentsFirstTermsNotNuTwistStatement.lean:23:137: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicModularFormMulArchInvariantStatement.lean:13:61: Unused tactic linter: `(exact GlobalTheory.AlgMul.exists_mul_algForms)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/UnlinkedLengthOneSegmentsFirstTermsNotNuTwistStatement.lean:23:74: Unused tactic linter: `(exact GlobalTheory.UnlinkedFirst.unlinked_first_of_len_one)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicModularFormMulArchInvariantStatement.lean:13:111: Unused tactic linter: `(intros; apply GlobalTheory.AlgMul.exists_mul_algForms <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/UnlinkedLengthOneSegmentsFirstTermsNotNuTwistStatement.lean:23:137: Unused tactic linter: `(intros; apply GlobalTheory.UnlinkedFirst.unlinked_first_of_len_one <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161587/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.StepCore
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/StepCore.lean:12:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [161589/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.StepPf
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/StepPf.lean:16:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/StepPf.lean:19:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/StepPf.lean:20:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [161592/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.EigenvectorSmallSubFiniteEigenApproxInequalityStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EigenvectorSmallSubFiniteEigenApproxInequalityStatement.lean:10:69: this tactic is never executed
+⚠ [161684/161710] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.SupercuspidalSupportOfLengthOneLanglandsDatumStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/SupercuspidalSupportOfLengthOneLanglandsDatumStatement.lean:21:86: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EigenvectorSmallSubFiniteEigenApproxInequalityStatement.lean:10:127: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/SupercuspidalSupportOfLengthOneLanglandsDatumStatement.lean:21:161: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EigenvectorSmallSubFiniteEigenApproxInequalityStatement.lean:10:69: Unused tactic linter: `(exact GlobalTheory.Cong.eigen_small_sub_finite_approx)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/SupercuspidalSupportOfLengthOneLanglandsDatumStatement.lean:21:86: Unused tactic linter: `(exact GlobalTheory.LocGL.LenOneSupport.hasSupport_first_of_isL_len_one)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EigenvectorSmallSubFiniteEigenApproxInequalityStatement.lean:10:127: Unused tactic linter: `(intros; apply GlobalTheory.Cong.eigen_small_sub_finite_approx <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/SupercuspidalSupportOfLengthOneLanglandsDatumStatement.lean:21:161: Unused tactic linter: `(intros;
+  apply GlobalTheory.LocGL.LenOneSupport.hasSupport_first_of_isL_len_one <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161593/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsAlgebraicFormWeightLevelSmoothAtPlace
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlace.lean:56:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlace.lean:64:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlace.lean:68:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlace.lean:77:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlace.lean:71:4: Unused tactic linter: `change RU E n k (RU E n x.1 u) = RU E n x.1 u` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161594/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsAlgebraicFormWeightLevelSmoothAtPlaceStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlaceStatement.lean:13:61: this tactic is never executed
+⚠ [161686/161710] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.IsTameOfMemWeilDeligneListSumStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsTameOfMemWeilDeligneListSumStatement.lean:20:66: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlaceStatement.lean:13:111: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsTameOfMemWeilDeligneListSumStatement.lean:20:121: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlaceStatement.lean:13:61: Unused tactic linter: `(exact GlobalTheory.Cong.exists_algForm_ofType)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsTameOfMemWeilDeligneListSumStatement.lean:20:66: Unused tactic linter: `(exact GlobalTheory.TameSum.isTameWD_of_mem_sumList)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAlgebraicFormWeightLevelSmoothAtPlaceStatement.lean:13:111: Unused tactic linter: `(intros; apply GlobalTheory.Cong.exists_algForm_ofType <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsTameOfMemWeilDeligneListSumStatement.lean:20:121: Unused tactic linter: `(intros; apply GlobalTheory.TameSum.isTameWD_of_mem_sumList <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161595/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.IsAutomorphicOfWeightOfNonzeroFixedFinPartForm
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsAutomorphicOfWeightOfNonzeroFixedFinPartForm.lean:36:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-⚠ [161596/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.IsAutomorphicOfWeightOfNonzeroFixedFinPartFormStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsAutomorphicOfWeightOfNonzeroFixedFinPartFormStatement.lean:13:63: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsAutomorphicOfWeightOfNonzeroFixedFinPartFormStatement.lean:13:115: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsAutomorphicOfWeightOfNonzeroFixedFinPartFormStatement.lean:13:63: Unused tactic linter: `(exact GlobalTheory.Cong.ofType_of_finPart_fixed)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsAutomorphicOfWeightOfNonzeroFixedFinPartFormStatement.lean:13:115: Unused tactic linter: `(intros; apply GlobalTheory.Cong.ofType_of_finPart_fixed <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161597/161616] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.PowValAdd
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PowValAdd.lean:72:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [161599/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.DenomBdd
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/DenomBdd.lean:95:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-⚠ [161600/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.TotalDegreeLeOfCol
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/TotalDegreeLeOfCol.lean:25:12: `MvPolynomial.totalDegree_finset_prod` has been deprecated: Use `MvPolynomial.totalDegree_finsetProd` instead
-⚠ [161601/161616] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.BlockBound
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/BlockBound.lean:59:32: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
-⚠ [161602/161617] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LatticeApproximationMittagLefflerStatement (5.0s)
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LatticeApproximationMittagLefflerStatement.lean:28:61: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LatticeApproximationMittagLefflerStatement.lean:28:111: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LatticeApproximationMittagLefflerStatement.lean:28:61: Unused tactic linter: `(exact GlobalTheory.BKLim.mittagLeffler_approx)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LatticeApproximationMittagLefflerStatement.lean:28:111: Unused tactic linter: `(intros; apply GlobalTheory.BKLim.mittagLeffler_approx <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [161603/161617] Replayed Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.NormDetLeAlt
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/NormDetLeAlt.lean:8:15: Variable name `inst` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _inst
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [161604/161617] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.SizeLe
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/SizeLe.lean:53:8: automatically included section variable(s) unused in theorem `_private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.SizeLe.0.UpperTheory.Gal
+⚠ [161691/161710] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ValuationNatCastLtOneOfInduces
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ValuationNatCastLtOneOfInduces.lean:44:0: automatically included section variable(s) unused in theorem `GlobalTheory.GalCut.mem_of_induces`:
   [NumberField E]
-  [IsCMField E]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField E] [IsCMField E] in theorem ...
+  omit [NumberField E] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/SizeLe.lean:56:8: automatically included section variable(s) unused in theorem `_private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SeparatingAlgebras.SizeLe.0.UpperTheory.Gal
+⚠ [161693/161710] Replayed Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.TraceLimits.ExistsTraceLimit
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:21:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:30:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:58:6: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:76:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:83:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:105:9: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:111:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TraceLimits/ExistsTraceLimit.lean:136:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [161695/161710] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsRationalLocalOperators
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:31:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:32:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:33:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:31:4: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.NormDivisibility.not_dvd_norm_of_not_mem <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:32:4: Unused tactic linter: `(intros;
+  apply @_root_.GlobalTheory.NormDivisibility.not_dvd_norm_of_not_mem <;>
+    first
+    | assumption
+    | infer_instance)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsRationalLocalOperators.lean:33:4: Unused tactic linter: `(intros; exact _root_.GlobalTheory.NormDivisibility.not_dvd_norm_of_not_mem ..)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [161696/161710] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExtendOfLocallyCauchy
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExtendOfLocallyCauchy.lean:13:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExtendOfLocallyCauchy.lean:22:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExtendOfLocallyCauchy.lean:43:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExtendOfLocallyCauchy.lean:44:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExtendOfLocallyCauchy.lean:55:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [161697/161710] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.PolyApproxOfDenseRange
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PolyApproxOfDenseRange.lean:45:47: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+⚠ [161700/161714] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsPseudoCharacterOfApproximatedByTracesStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsPseudoCharacterOfApproximatedByTracesStatement.lean:9:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsPseudoCharacterOfApproximatedByTracesStatement.lean:9:121: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsPseudoCharacterOfApproximatedByTracesStatement.lean:9:66: Unused tactic linter: `exact GlobalTheory.PsChar.isPsChar_of_polyApprox_trc` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsPseudoCharacterOfApproximatedByTracesStatement.lean:9:121: Unused tactic linter: `(intros; apply GlobalTheory.PsChar.isPsChar_of_polyApprox_trc <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [161701/161714] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ApproximatedTraceSystemLocallyCauchy
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ApproximatedTraceSystemLocallyCauchy.lean:15:11: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+⚠ [161702/161714] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ApproximatedTraceSystemLocallyCauchyStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ApproximatedTraceSystemLocallyCauchyStatement.lean:9:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ApproximatedTraceSystemLocallyCauchyStatement.lean:9:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ApproximatedTraceSystemLocallyCauchyStatement.lean:9:62: Unused tactic linter: `exact GlobalTheory.polyApprox_trc_locally_cauchy` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ApproximatedTraceSystemLocallyCauchyStatement.lean:9:113: Unused tactic linter: `(intros; apply GlobalTheory.polyApprox_trc_locally_cauchy <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [161706/161719] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ApartOfNotMem
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ApartOfNotMem.lean:25:0: automatically included section variable(s) unused in theorem `GlobalTheory.Cong.OffTLimit.apart_of_not_mem`:
   [NumberField E]
   [IsCMField E]
+  [Fact (Nat.Prime l)]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField E] [IsCMField E] in theorem ...
+  omit [NumberField E] [IsCMField E] [Fact (Nat.Prime l)] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [161605/161619] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBreuilKisinBasisLimitLattice (9.9s)
-⚠ [161608/161619] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBreuilKisinBasisLimitLatticeStatement (10s)
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBreuilKisinBasisLimitLatticeStatement.lean:12:57: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ApartOfNotMem.lean:34:0: automatically included section variable(s) unused in theorem `GlobalTheory.Cong.OffTLimit.z_eq_of_equiv`:
+  [IsCMField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCMField E] in theorem ...
 
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBreuilKisinBasisLimitLatticeStatement.lean:12:103: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBreuilKisinBasisLimitLatticeStatement.lean:12:57: Unused tactic linter: `(exact GlobalTheory.BKLim.limit_pre_exists)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBreuilKisinBasisLimitLatticeStatement.lean:12:103: Unused tactic linter: `(intros; apply GlobalTheory.BKLim.limit_pre_exists <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [161710/161719] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.BlowUpFibreSemilocal
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/BlowUpFibreSemilocal.lean:68:2: Try this: intro hC E Ω _ _ _ _ _ _ l _ ι a ha U _ hW r w hwl hr hss C hlin hCC P AI hT A hA O _ _ _ Bw hBw
