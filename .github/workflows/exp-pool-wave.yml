@@ -16,6 +16,7 @@ on:
       horizon_h: {description: 'hours of VM work to stay ahead', default: '8'}
       chain_left: {description: 'waves left in this chain, this one included (1 = do not dispatch another)', default: '1'}
       fails: {description: 'consecutive failed waves before this one', default: '0'}
+      region_start: {description: 'DFS position from which modules may be planned (empty = keep a zone ahead of the estimated VM position; 0 = whole graph; the VM may then build the same modules, which is wasted work but not wrong)', default: ''}
 permissions:
   contents: read
 concurrency: {group: exp-pool-wave, cancel-in-progress: false}
@@ -31,6 +32,7 @@ env:
   WAVE_HORIZON: ${{ inputs.horizon_h || '8' }}
   CHAIN_LEFT: ${{ inputs.chain_left || '1' }}
   FAILS: ${{ inputs.fails || '0' }}
+  WAVE_REGION_START: ${{ inputs.region_start || '' }}
   VM_RATE_DEFAULT: "25"   # used only if progress.tsv has no rate; measured 22-25 modules/min on 2026-11-22
 jobs:
   plan:

@@ -123,6 +123,11 @@ def region(dag, avail, index_tsv, j, cap, s, seed, horizon_h, rate, out):
     p_idx = max(pos[m] for m in idx_mods if m in pos)
     p_vm = int(p_idx + rate * lag_min)
     p0 = int(p_vm + rate * 60 * horizon_h)
+    # Optional override (workflow input region_start): plan from this DFS position instead of keeping a VM zone
+    # ahead of the estimated VM position. 0 = the whole graph. Empty/unset = the estimate above (unchanged behaviour).
+    ov = os.environ.get('WAVE_REGION_START', '').strip()
+    if ov:
+        p0 = int(ov)
     job, load = {}, [0] * j
     for m in order[p0:]:
         if m in avail:
@@ -166,12 +171,15 @@ def region(dag, avail, index_tsv, j, cap, s, seed, horizon_h, rate, out):
             'dfs_span': [min(pos[m] for m in job), max(pos[m] for m in job)] if job else None,
             'depths': [min(dag[m][0] for m in job), max(dag[m][0] for m in job)] if job else None}
     if job:
-        ahead = min(pos[m] for m in job) - p_vm
         now = datetime.datetime.now(datetime.timezone.utc)
         plan['planned_utc'] = now.strftime('%Y-%m-%dT%H:%MZ')
-        plan['vm_hours_ahead'] = round(ahead / rate / 60, 1)
-        # the VM reaches this wave's first module (in its DFS order) at about this time; merge before it
-        plan['merge_by_utc'] = (now + datetime.timedelta(minutes=ahead / rate)).strftime('%Y-%m-%dT%H:%MZ')
+        if not ov:
+            ahead = min(pos[m] for m in job) - p_vm
+            plan['vm_hours_ahead'] = round(ahead / rate / 60, 1)
+            # the VM reaches this wave's first module (in its DFS order) at about this time; merge before it
+            plan['merge_by_utc'] = (now + datetime.timedelta(minutes=ahead / rate)).strftime('%Y-%m-%dT%H:%MZ')
+        else:
+            plan['region_start_override'] = p0
     # which earlier pool waves this wave builds on (a VM merge must include them, in order)
     import glob, re
     wave_of = {}
