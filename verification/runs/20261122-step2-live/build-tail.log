@@ -1,0 +1,200 @@
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110230/110245] Replayed Development.AbelianVarietyTheory.Proofs.TwistedOperators.LatticeFamilyAdoptionFourthStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:57: Unused tactic linter: `exact GlobalTheory.BigTop.PtAt.nmjT_at_tied` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:103: Unused tactic linter: `(intros; apply GlobalTheory.BigTop.PtAt.nmjT_at_tied <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110232/110245] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizedPartOfClassSumStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:67: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:123: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:67: Unused tactic linter: `exact GlobalTheory.Fc.Ind.pNmj_of_pDiv_of_classSumPin` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:123: Unused tactic linter: `(intros; apply GlobalTheory.Fc.Ind.pNmj_of_pDiv_of_classSumPin <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110233/110257] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.RowSideCardEqOfCoord
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/RowSideCardEqOfCoord.lean:17:365: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [110235/110257] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.BaseLevelRowsEqDimensionAllStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseLevelRowsEqDimensionAllStatement.lean:7:68: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseLevelRowsEqDimensionAllStatement.lean:7:125: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseLevelRowsEqDimensionAllStatement.lean:7:68: Unused tactic linter: `exact GlobalTheory.Fc.Ind.base_level_rows_eq_dimension` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseLevelRowsEqDimensionAllStatement.lean:7:125: Unused tactic linter: `(intros; apply GlobalTheory.Fc.Ind.base_level_rows_eq_dimension <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110237/110257] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.RowsOfAllPartPropertiesStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RowsOfAllPartPropertiesStatement.lean:7:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RowsOfAllPartPropertiesStatement.lean:7:97: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RowsOfAllPartPropertiesStatement.lean:7:54: Unused tactic linter: `exact GlobalTheory.Fc.Ind.pRows_of_parts` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RowsOfAllPartPropertiesStatement.lean:7:97: Unused tactic linter: `(intros; apply GlobalTheory.Fc.Ind.pRows_of_parts <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110239/110257] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.EventualRowsOfClassSumsStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventualRowsOfClassSumsStatement.lean:12:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventualRowsOfClassSumsStatement.lean:12:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventualRowsOfClassSumsStatement.lean:12:57: Unused tactic linter: `exact GlobalTheory.Fc.Ind.evW_pRows_of_rows` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventualRowsOfClassSumsStatement.lean:12:103: Unused tactic linter: `(intros; apply GlobalTheory.Fc.Ind.evW_pRows_of_rows <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110242/110257] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EvWCOnPtOfGuardedStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvWCOnPtOfGuardedStatement.lean:14:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvWCOnPtOfGuardedStatement.lean:14:131: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvWCOnPtOfGuardedStatement.lean:14:71: Unused tactic linter: `exact _root_.GlobalTheory.Fc.Ind.evWC_onPt_of_guarded_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvWCOnPtOfGuardedStatement.lean:14:131: Unused tactic linter: `(intros; apply _root_.GlobalTheory.Fc.Ind.evWC_onPt_of_guarded_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110247/110276] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ClassSumDivisorAllStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ClassSumDivisorAllStatement.lean:11:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ClassSumDivisorAllStatement.lean:11:93: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ClassSumDivisorAllStatement.lean:11:52: Unused tactic linter: `exact GlobalTheory.GeoTies.linked_ties` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ClassSumDivisorAllStatement.lean:11:93: Unused tactic linter: `(intros; apply GlobalTheory.GeoTies.linked_ties <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110249/110276] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GeometricConditionLargeGridStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GeometricConditionLargeGridStatement.lean:13:70: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GeometricConditionLargeGridStatement.lean:13:129: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GeometricConditionLargeGridStatement.lean:13:70: Unused tactic linter: `exact GlobalTheory.Mem.LiteralAutomorphy.rowGeo_at_gridA` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GeometricConditionLargeGridStatement.lean:13:129: Unused tactic linter: `(intros; apply GlobalTheory.Mem.LiteralAutomorphy.rowGeo_at_gridA <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110250/110276] Replayed Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.LargeFieldLinkedBundlesExist
+warning: src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/LargeFieldLinkedBundlesExist.lean:34:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/LargeFieldLinkedBundlesExist.lean:34:22: Unused tactic linter: `exact ⟨τ', key⟩` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110252/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SideWChrStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWChrStatement.lean:14:78: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWChrStatement.lean:14:145: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWChrStatement.lean:14:78: Unused tactic linter: `exact _root_.GlobalTheory.PlugPt.side_weight_psi_values_tame_tie` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWChrStatement.lean:14:145: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.PlugPt.side_weight_psi_values_tame_tie <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110254/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SideWExportSmallStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWExportSmallStatement.lean:14:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWExportSmallStatement.lean:14:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWExportSmallStatement.lean:14:62: Unused tactic linter: `exact _root_.GlobalTheory.sideW_export_small_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWExportSmallStatement.lean:14:113: Unused tactic linter: `(intros; apply _root_.GlobalTheory.sideW_export_small_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110256/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SideWTiesStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWTiesStatement.lean:14:76: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWTiesStatement.lean:14:141: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWTiesStatement.lean:14:76: Unused tactic linter: `exact _root_.GlobalTheory.PlugPt.side_weight_ties_of_ray_field` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SideWTiesStatement.lean:14:141: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.PlugPt.side_weight_ties_of_ray_field <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110258/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.RaysOfRayRecStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RaysOfRayRecStatement.lean:14:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RaysOfRayRecStatement.lean:14:127: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RaysOfRayRecStatement.lean:14:69: Unused tactic linter: `exact _root_.GlobalTheory.Plug.RaysW.rays_of_rayRec_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RaysOfRayRecStatement.lean:14:127: Unused tactic linter: `(intros; apply _root_.GlobalTheory.Plug.RaysW.rays_of_rayRec_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110262/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SidePtPartOfPackStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SidePtPartOfPackStatement.lean:20:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SidePtPartOfPackStatement.lean:20:131: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SidePtPartOfPackStatement.lean:20:71: Unused tactic linter: `exact _root_.GlobalTheory.PlugPt.pin_pt_of_bundle_witness` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SidePtPartOfPackStatement.lean:20:131: Unused tactic linter: `(intros; apply _root_.GlobalTheory.PlugPt.pin_pt_of_bundle_witness <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [110264/110276] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ClassSumPinOfReadAtStatement
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClassSumPinOfReadAtStatement.lean:21:77: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClassSumPinOfReadAtStatement.lean:21:143: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClassSumPinOfReadAtStatement.lean:21:77: Unused tactic linter: `exact _root_.GlobalTheory.ClassSumPinLink.pIota_classSumPin_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClassSumPinOfReadAtStatement.lean:21:143: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.ClassSumPinLink.pIota_classSumPin_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
