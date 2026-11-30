@@ -1,100 +1,8 @@
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/EmbOrbitAlt.lean:93:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
 The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66214/66230] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WeilGroupRestriction
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:17:0: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.comap_eq_of_isPlaceOver`:
-  [NumberField K]
-  [NumberField L]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField K] [NumberField L] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:40:8: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.resG_apply`:
-  [NumberField K]
-  [NumberField L]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField K] [NumberField L] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:68:0: automatically included section variable(s) unused in theorem `GlobalTheory.WeilRestrict.resG_mem_Dec`:
-  [NumberField K]
-  [NumberField L]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [NumberField K] [NumberField L] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupRestriction.lean:114:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66226/66245] Replayed Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.IsCrIff
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/IsCrIff.lean:10:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66227/66245] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithKleimanHeightNefOfIsNef (3135s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNef.lean:57:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNef.lean:59:64: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNef.lean:61:16: `ENat.top_ne_coe` has been deprecated: Use `ENat.top_ne_natCast` instead
-✔ [66229/66250] Built Development.AutomorphicArithmetic.AutomorphicVarieties.AutomorphicForms.Hypotheses2 (3673s)
-⚠ [66230/66250] Replayed Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.OpenFix
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/OpenFix.lean:15:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/OpenFix.lean:12:15: Variable name `inst` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _inst
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [66231/66252] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithKleimanHeightNefOfIsNefStatement (2584s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNefStatement.lean:11:58: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNefStatement.lean:11:105: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNefStatement.lean:11:58: Unused tactic linter: `exact GlobalTheory.KleimanNef.htNef_of_isNef` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithKleimanHeightNefOfIsNefStatement.lean:11:105: Unused tactic linter: `(intros; apply GlobalTheory.KleimanNef.htNef_of_isNef <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [66232/66252] Replayed Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.OpenField
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/OpenField.lean:30:111: Variable name `hφ` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hφ
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [66233/66252] Built Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.CrystallineBaseChange.CqStmt (4158s)
-⚠ [66234/66253] Replayed Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.AdmRes
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/AdmRes.lean:71:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPower.lean:116:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -102,82 +10,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/AdmRes.lean:73:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/AdmRes.lean:75:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/AdmRes.lean:97:111: Variable name `hφ` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hφ
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [66236/66254] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithSelfIntersectionMonoOfIsNef (3413s)
-⚠ [66237/66254] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.AbsoluteGaloisAbelianizationEqOneOfMemOpenSubgro
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/AbsoluteGaloisAbelianizationEqOneOfMemOpenSubgro.lean:12:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66239/66256] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAbelianizedGaloisHomOfClosureIso
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAbelianizedGaloisHomOfClosureIso.lean:38:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAbelianizedGaloisHomOfClosureIso.lean:39:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-✔ [66240/66256] Built Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.CrystallineBaseChange.PotRes (4311s)
-⚠ [66241/66256] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.FrobeniusRestrictScalarsPowModInertia
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusRestrictScalarsPowModInertia.lean:53:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusRestrictScalarsPowModInertia.lean:54:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusRestrictScalarsPowModInertia.lean:55:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusRestrictScalarsPowModInertia.lean:58:4: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPower.lean:125:2: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -185,16 +18,183 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66242/66256] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithSelfIntersectionMonoOfIsNefStatement (3294s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithSelfIntersectionMonoOfIsNefStatement.lean:11:66: this tactic is never executed
+⚠ [66378/66396] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsFixingActsAsFrobeniusPowerResidue
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:52:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:53:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:55:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:56:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:57:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidue.lean:60:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66379/66398] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.DecompositionGroupActsResiduesFrobeniusPowerStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPowerStatement.lean:11:65: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithSelfIntersectionMonoOfIsNefStatement.lean:11:121: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPowerStatement.lean:11:119: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithSelfIntersectionMonoOfIsNefStatement.lean:11:66: Unused tactic linter: `exact GlobalTheory.HSNefMono.selfInter_mono_of_isNef` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPowerStatement.lean:11:65: Unused tactic linter: `exact GlobalTheory.DecFrobPow.exists_field_cong_pow` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithSelfIntersectionMonoOfIsNefStatement.lean:11:121: Unused tactic linter: `(intros; apply GlobalTheory.HSNefMono.selfInter_mono_of_isNef <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/DecompositionGroupActsResiduesFrobeniusPowerStatement.lean:11:119: Unused tactic linter: `(intros; apply GlobalTheory.DecFrobPow.exists_field_cong_pow <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66380/66398] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsFixingActsAsFrobeniusPowerResidueStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidueStatement.lean:12:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidueStatement.lean:12:117: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidueStatement.lean:12:64: Unused tactic linter: `exact GlobalTheory.GaloisLift.exists_fixing_actsAs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsFixingActsAsFrobeniusPowerResidueStatement.lean:12:117: Unused tactic linter: `(intros; apply GlobalTheory.GaloisLift.exists_fixing_actsAs <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66383/66405] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WeilGroupAtPlaceDenseInDecompositionGroupStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupAtPlaceDenseInDecompositionGroupStatement.lean:8:65: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupAtPlaceDenseInDecompositionGroupStatement.lean:8:119: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupAtPlaceDenseInDecompositionGroupStatement.lean:8:65: Unused tactic linter: `exact GlobalTheory.WeilDeligne.exists_weil_apply_eq` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WeilGroupAtPlaceDenseInDecompositionGroupStatement.lean:8:119: Unused tactic linter: `(intros; apply GlobalTheory.WeilDeligne.exists_weil_apply_eq <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66385/66405] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsWeilOfFixes
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixes.lean:19:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixes.lean:79:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixes.lean:80:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixes.lean:81:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66386/66405] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsWeilOfFixesStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixesStatement.lean:11:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixesStatement.lean:11:113: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixesStatement.lean:11:62: Unused tactic linter: `exact GlobalTheory.WeilSurj.exists_weil_of_fixes` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeilOfFixesStatement.lean:11:113: Unused tactic linter: `(intros; apply GlobalTheory.WeilSurj.exists_weil_of_fixes <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66387/66405] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LocalEmbeddingWeilActionFiniteExtension
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingWeilActionFiniteExtension.lean:34:11: `continuous_mul_left` has been deprecated: Use `continuous_const_mul` instead
+⚠ [66388/66406] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsLocalExtensionOfFiniteIndexWeilSubgroupStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsLocalExtensionOfFiniteIndexWeilSubgroupStatement.lean:20:77: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsLocalExtensionOfFiniteIndexWeilSubgroupStatement.lean:20:143: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsLocalExtensionOfFiniteIndexWeilSubgroupStatement.lean:20:77: Unused tactic linter: `exact GlobalTheory.LocalExtField.exists_localExt_of_finiteIndex` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsLocalExtensionOfFiniteIndexWeilSubgroupStatement.lean:20:143: Unused tactic linter: `(intros;
+  apply GlobalTheory.LocalExtField.exists_localExt_of_finiteIndex <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66389/66406] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LocalEmbeddingWeilActionFiniteExtensionStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingWeilActionFiniteExtensionStatement.lean:11:68: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingWeilActionFiniteExtensionStatement.lean:11:125: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingWeilActionFiniteExtensionStatement.lean:11:68: Unused tactic linter: `exact GlobalTheory.LocDec.eq_adjoin_of_fixing_iff_weil` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingWeilActionFiniteExtensionStatement.lean:11:125: Unused tactic linter: `(intros; apply GlobalTheory.LocDec.eq_adjoin_of_fixing_iff_weil <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66390/66406] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CompletionEmbeddingCompatibleClosures
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/CompletionEmbeddingCompatibleClosures.lean:13:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
