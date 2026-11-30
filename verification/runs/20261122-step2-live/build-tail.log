@@ -1,17 +1,3 @@
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [100430/100450] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.ThetaIntegralKernelLieAlgebraStable
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaIntegralKernelLieAlgebraStable.lean:143:11: `HasSubset.Subset.eventuallyLE` has been deprecated: Use `LE.le.eventuallyLE` instead
-
-Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.eventuallyLE` to `LE.le.eventuallyLE x`).
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaIntegralKernelLieAlgebraStable.lean:248:56: Variable name `A₁` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _A₁
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [100431/100452] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFactorOfStageTriangle (1272s)
-⚠ [100433/100453] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.SmallStageThetaIntegralLargeRankCase (1412s)
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:49:4: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -198,3 +184,17 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [100443/100459] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.StageTriangleFactorStepFirstStatement (3573s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangleFactorStepFirstStatement.lean:28:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangleFactorStepFirstStatement.lean:28:101: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangleFactorStepFirstStatement.lean:28:56: Unused tactic linter: `exact GlobalTheory.SqStepBig.towerStep_big` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangleFactorStepFirstStatement.lean:28:101: Unused tactic linter: `(intros; apply GlobalTheory.SqStepBig.towerStep_big <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [100444/100459] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TowerStageSuccessorCoefficients (3785s)
