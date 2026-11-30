@@ -1,27 +1,4 @@
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [110230/110245] Replayed Development.AbelianVarietyTheory.Proofs.TwistedOperators.LatticeFamilyAdoptionFourthStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:57: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:103: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:57: Unused tactic linter: `exact GlobalTheory.BigTop.PtAt.nmjT_at_tied` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeFamilyAdoptionFourthStatement.lean:15:103: Unused tactic linter: `(intros; apply GlobalTheory.BigTop.PtAt.nmjT_at_tied <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [110232/110245] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizedPartOfClassSumStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:67: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:123: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:67: Unused tactic linter: `exact GlobalTheory.Fc.Ind.pNmj_of_pDiv_of_classSumPin` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NormalizedPartOfClassSumStatement.lean:9:123: Unused tactic linter: `(intros; apply GlobalTheory.Fc.Ind.pNmj_of_pDiv_of_classSumPin <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -196,5 +173,28 @@ warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLift
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClassSumPinOfReadAtStatement.lean:21:143: Unused tactic linter: `(intros;
   apply _root_.GlobalTheory.ClassSumPinLink.pIota_classSumPin_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [110268/110277] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkedTies (6250s)
+⚠ [110269/110277] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.WittTowerTopStageThetaNormFormula (6771s)
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerTopStageThetaNormFormula.lean:33:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerTopStageThetaNormFormula.lean:56:77: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerTopStageThetaNormFormula.lean:56:143: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerTopStageThetaNormFormula.lean:56:77: Unused tactic linter: `exact _root_.GlobalTheory.SqTower.theta_tower_top_stage_norm_eq` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerTopStageThetaNormFormula.lean:56:143: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.SqTower.theta_tower_top_stage_norm_eq <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
