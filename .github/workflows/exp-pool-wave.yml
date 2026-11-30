@@ -321,4 +321,5 @@ jobs:
           echo "dispatching $next (chain_left $((CHAIN_LEFT-1)), fails $fails)"
           gh workflow run exp-pool-wave.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" \
             -f wave="$next" -f jobs="$WAVE_J" -f cap="$WAVE_CAP" -f spot_jobs="$WAVE_S" -f seed="$WAVE_SEED" \
-            -f horizon_h="$WAVE_HORIZON" -f chain_left="$((CHAIN_LEFT-1))" -f fails="$fails"
+            -f horizon_h="$WAVE_HORIZON" -f chain_left="$((CHAIN_LEFT-1))" -f fails="$fails" \
+            -f region_start="$WAVE_REGION_START"
