@@ -1,17 +1,3 @@
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [100434/100453] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.SquareIdentityOfMatching
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SquareIdentityOfMatching.lean:177:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SquareIdentityOfMatching.lean:174:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
 The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
@@ -196,5 +182,19 @@ warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageCo
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageConstantTriangleStatement.lean:28:89: Unused tactic linter: `(intros; apply GlobalTheory.SqTower.top_stage <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [100449/100461] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TowerStageSuccessorCoefficientsStatement (3633s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TowerStageSuccessorCoefficientsStatement.lean:40:87: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TowerStageSuccessorCoefficientsStatement.lean:40:163: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TowerStageSuccessorCoefficientsStatement.lean:40:87: Unused tactic linter: `exact GlobalTheory.HermitianSkewAdaptation.tower_stage_successor_relation` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TowerStageSuccessorCoefficientsStatement.lean:40:163: Unused tactic linter: `(intros;
+  apply GlobalTheory.HermitianSkewAdaptation.tower_stage_successor_relation <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
