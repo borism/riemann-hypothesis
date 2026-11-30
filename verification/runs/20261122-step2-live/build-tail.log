@@ -1,84 +1,3 @@
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66436/66448] Replayed Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsOddPrimeGtTwoBounds
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsOddPrimeGtTwoBounds.lean:73:12: `zero_le'` has been deprecated: Use `zero_le` instead
-⚠ [66437/66451] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.NefHermitianSmallSectionsKeyInequalityStatement (3171s)
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefHermitianSmallSectionsKeyInequalityStatement.lean:11:51: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefHermitianSmallSectionsKeyInequalityStatement.lean:11:91: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefHermitianSmallSectionsKeyInequalityStatement.lean:11:51: Unused tactic linter: `exact GlobalTheory.HSNefCore.key_ineq` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefHermitianSmallSectionsKeyInequalityStatement.lean:11:91: Unused tactic linter: `(intros; apply GlobalTheory.HSNefCore.key_ineq <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [66438/66451] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAddValuationFinExt
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAddValuationFinExt.lean:34:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66439/66451] Built Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.LaGlob (4037s)
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:92:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:93:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:95:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:96:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:99:6: try 'simp' instead of 'simpa'
-
-Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaGlob.lean:104:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [66440/66451] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.HodgeJumpMultiplicityRestrictFiniteExt
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HodgeJumpMultiplicityRestrictFiniteExt.lean:27:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HodgeJumpMultiplicityRestrictFiniteExt.lean:27:16: Try this: 
-  haveI̵
-
 The goal is a proposition, so `have` is preferred over `haveI`.
 The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
@@ -198,3 +117,84 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66444/66455] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithLogSmallSectionsUpperBoundStatement (2120s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithLogSmallSectionsUpperBoundStatement.lean:11:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithLogSmallSectionsUpperBoundStatement.lean:11:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithLogSmallSectionsUpperBoundStatement.lean:11:50: Unused tactic linter: `exact GlobalTheory.HSNef.lc_le_bound` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithLogSmallSectionsUpperBoundStatement.lean:11:89: Unused tactic linter: `(intros; apply GlobalTheory.HSNef.lc_le_bound <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [66445/66458] Built Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.LaDeRham (2413s)
+warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaDeRham.lean:23:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaDeRham.lean:56:30: This simp argument is unused:
+  hB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LocBridge.repE, r₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaDeRham.lean:72:466: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [66446/66462] Replayed Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FixedSubgroup
+warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FixedSubgroup.lean:5:7: Variable name `inst` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inst
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FixedSubgroup.lean:6:9: Variable name `inst_1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inst_1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FixedSubgroup.lean:7:11: Variable name `inst_2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inst_2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FixedSubgroup.lean:7:39: Variable name `inst_3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inst_3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [66449/66462] Replayed Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.LaCyc
+warning: src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/LaCyc.lean:25:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66451/66462] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.AlgebraicCharacters.ChIndep
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/AlgebraicCharacters/ChIndep.lean:197:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [66454/66462] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ArithNefVolumeUpperBound (1871s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithNefVolumeUpperBound.lean:32:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [66455/66463] Built Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.EpsArt (1863s)
