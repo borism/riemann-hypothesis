@@ -1,30 +1,3 @@
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:50:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:89:92: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:89:173: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:89:92: Unused tactic linter: `exact _root_.GlobalTheory.StageSmallBig.smallStage_thetaIntegral_of_large_rank` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SmallStageThetaIntegralLargeRankCase.lean:89:173: Unused tactic linter: `(intros;
-  apply _root_.GlobalTheory.StageSmallBig.smallStage_thetaIntegral_of_large_rank <;> assumption)` does nothing
-
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 ⚠ [100434/100453] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.SquareIdentityOfMatching
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SquareIdentityOfMatching.lean:177:4: Try this: 
@@ -198,3 +171,30 @@ warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangle
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 ✔ [100444/100459] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.TowerStageSuccessorCoefficients (3785s)
+⚠ [100446/100459] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.ThetaTowerStageNormFactorization (4253s)
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaTowerStageNormFactorization.lean:58:88: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaTowerStageNormFactorization.lean:58:165: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaTowerStageNormFactorization.lean:58:88: Unused tactic linter: `exact _root_.GlobalTheory.StageFactor.theta_tower_stage_norm_factorization` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaTowerStageNormFactorization.lean:58:165: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.StageFactor.theta_tower_stage_norm_factorization <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [100447/100459] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsStageConstantTriangleStatement (5228s)
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageConstantTriangleStatement.lean:28:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageConstantTriangleStatement.lean:28:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageConstantTriangleStatement.lean:28:50: Unused tactic linter: `exact GlobalTheory.SqTower.top_stage` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsStageConstantTriangleStatement.lean:28:89: Unused tactic linter: `(intros; apply GlobalTheory.SqTower.top_stage <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
