@@ -1,23 +1,3 @@
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [125500/125513] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LocalComponentsUnitarisableStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:75: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:139: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:75: Unused tactic linter: `exact GlobalTheory.RowSplitUnit.finTyp_rows_locS_unitarisable` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:139: Unused tactic linter: `(intros;
-  apply GlobalTheory.RowSplitUnit.finTyp_rows_locS_unitarisable <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [125501/125513] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GaloisFamilyIrreducible
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:474: Variable name `hCS` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hCS
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
 warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:512: Variable name `hMI` is not explicitly referenced.
@@ -198,3 +178,23 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
+⚠ [125512/125517] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsotypicRealNonzeroStatement (2343s)
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsotypicRealNonzeroStatement.lean:17:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsotypicRealNonzeroStatement.lean:17:117: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsotypicRealNonzeroStatement.lean:17:64: Unused tactic linter: `exact GlobalTheory.LiftRef.local_lift_at_reference` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsotypicRealNonzeroStatement.lean:17:117: Unused tactic linter: `(intros; apply GlobalTheory.LiftRef.local_lift_at_reference <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125513/125517] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LiftAllOfInputs (2149s)
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LiftAllOfInputs.lean:21:110: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
