@@ -1,4 +1,3 @@
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyPlaceDataStatement.lean:21:155: Variable name `c` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _c
@@ -198,3 +197,4 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GoodFiniteTypesAllStatement.lean:15:101: Unused tactic linter: `(intros; apply GlobalTheory.GoodMem.goodFTAll_atMem <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [125602/125605] Built Development.AbelianVarietyTheory.Proofs.SatakeParameters.FactsAtMembership (4825s)
