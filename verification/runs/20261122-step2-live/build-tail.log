@@ -1,31 +1,177 @@
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:81: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:46: Unused tactic linter: `exact GlobalTheory.RefTheta.main` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:81: Unused tactic linter: `(intros; apply GlobalTheory.RefTheta.main <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125500/125513] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LocalComponentsUnitarisableStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:139: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:75: Unused tactic linter: `exact GlobalTheory.RowSplitUnit.finTyp_rows_locS_unitarisable` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:139: Unused tactic linter: `(intros;
+  apply GlobalTheory.RowSplitUnit.finTyp_rows_locS_unitarisable <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125501/125513] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GaloisFamilyIrreducible
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:474: Variable name `hCS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:512: Variable name `hMI` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hMI
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:543: Variable name `hstar` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hstar
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:596: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:634: Variable name `hsp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:741: Variable name `hCh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:856: Variable name `Sp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Sp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:1035: Variable name `hinj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hinj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:1084: Variable name `hsurj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsurj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:1219: Variable name `hne` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hne
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:1294: Variable name `hind` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hind
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GaloisFamilyIrreducible.lean:111:1382: Variable name `htop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [125503/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SplitPairThetaLowestStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitPairThetaLowestStatement.lean:29:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitPairThetaLowestStatement.lean:29:111: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitPairThetaLowestStatement.lean:29:61: Unused tactic linter: `exact GlobalTheory.RefPair.split_pair_theta_mu0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitPairThetaLowestStatement.lean:29:111: Unused tactic linter: `(intros; apply GlobalTheory.RefPair.split_pair_theta_mu0 <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125504/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.StandardFrameNonsplitMaxCompactInLevelStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/StandardFrameNonsplitMaxCompactInLevelStatement.lean:26:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/StandardFrameNonsplitMaxCompactInLevelStatement.lean:26:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/StandardFrameNonsplitMaxCompactInLevelStatement.lean:26:57: Unused tactic linter: `exact GlobalTheory.NonSplitLevel.lift_level` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/StandardFrameNonsplitMaxCompactInLevelStatement.lean:26:103: Unused tactic linter: `(intros; apply GlobalTheory.NonSplitLevel.lift_level <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125506/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ThetaIsotypicInnerNeZero
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZero.lean:37:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZero.lean:81:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [125507/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ThetaIsotypicInnerNeZeroStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZeroStatement.lean:17:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZeroStatement.lean:17:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZeroStatement.lean:17:50: Unused tactic linter: `exact GlobalTheory.LiftSplitLoc.main` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ThetaIsotypicInnerNeZeroStatement.lean:17:89: Unused tactic linter: `(intros; apply GlobalTheory.LiftSplitLoc.main <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125508/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SphericalInertiaOfIsotypicStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SphericalInertiaOfIsotypicStatement.lean:17:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SphericalInertiaOfIsotypicStatement.lean:17:97: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SphericalInertiaOfIsotypicStatement.lean:17:54: Unused tactic linter: `exact GlobalTheory.SphInertRef.sph_inert` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SphericalInertiaOfIsotypicStatement.lean:17:97: Unused tactic linter: `(intros; apply GlobalTheory.SphInertRef.sph_inert <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125509/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.InfinityTypeOfLift
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLift.lean:75:29: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [NG.evPt, h1, h2]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: src/Development/AbelianVarietyTheory/Definitions/LatticeFrames/AdmissiblePeriodOfPeriodInt.lean:462:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/LatticeFrames/AdmissiblePeriodOfPeriodInt.lean:487:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/LatticeFrames/AdmissiblePeriodOfPeriodInt.lean:509:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [124845/124859] Replayed Development.AbelianVarietyTheory.Definitions.GaloisGeometry.UnitaryRealisationReadingOfIdempotentActsViaLeve
-warning: src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/UnitaryRealisationReadingOfIdempotentActsViaLeve.lean:129:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLift.lean:78:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -33,168 +179,22 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/UnitaryRealisationReadingOfIdempotentActsViaLeve.lean:157:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/UnitaryRealisationReadingOfIdempotentActsViaLeve.lean:169:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [124846/124859] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.E0ReadOfEigenLabeling
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabeling.lean:89:146: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabeling.lean:89:152: Variable name `c` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _c
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [124847/124859] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.E0ReadOfEigenLabelingStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:18:157: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:18:163: Variable name `c` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _c
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:19:124: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:19:237: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:19:124: Unused tactic linter: `exact
-  GlobalTheory.HeightCounting.Up.IdempotentAdelicReading.goodIdempotentReadsAsGoodTypeProjector_realOfRead` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLift.lean:235:6: Unused tactic linter: `push_cast` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/E0ReadOfEigenLabelingStatement.lean:19:237: Unused tactic linter: `(intros;
-  apply GlobalTheory.HeightCounting.Up.IdempotentAdelicReading.goodIdempotentReadsAsGoodTypeProjector_realOfRead <;>
-    assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLift.lean:248:41: Unused tactic linter: `push_cast` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [124848/124859] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ExistsCanonicalModuleSuccessor
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsCanonicalModuleSuccessor.lean:120:14: Unused tactic linter: `beta_reduce` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [124849/124859] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.PartsGiveDimensionStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimensionStatement.lean:7:49: this tactic is never executed
+⚠ [125510/125517] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.InfinityTypeOfLiftStatement
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLiftStatement.lean:17:52: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimensionStatement.lean:7:87: this tactic is never executed
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLiftStatement.lean:17:93: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimensionStatement.lean:7:49: Unused tactic linter: `exact GlobalTheory.NRows.Parts.main` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLiftStatement.lean:17:52: Unused tactic linter: `exact GlobalTheory.LiftInfRef.lift_inf` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimensionStatement.lean:7:87: Unused tactic linter: `(intros; apply GlobalTheory.NRows.Parts.main <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [124850/124859] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsTiedRealizationPlace
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlace.lean:32:109: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlace.lean:32:113: Variable name `n` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _n
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [124851/124859] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsTiedRealizationPlaceStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:14:147: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:14:151: Variable name `n` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _n
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:15:64: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:15:117: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:15:64: Unused tactic linter: `exact GlobalTheory.HeightCounting.Up.tied_of_layer` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTiedRealizationPlaceStatement.lean:15:117: Unused tactic linter: `(intros; apply GlobalTheory.HeightCounting.Up.tied_of_layer <;> assumption)` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [124852/124859] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.LabelSettingTameGenerator
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LabelSettingTameGenerator.lean:47:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LabelSettingTameGenerator.lean:49:4: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LabelSettingTameGenerator.lean:56:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [124854/124859] Replayed Development.AbelianVarietyTheory.Proofs.SatakeParameters.ImportsBisTer
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ImportsBisTer.lean:28:2: Try this: 
-  haveI̵
-
-The goal is a proposition, so `have` is preferred over `haveI`.
-The difference between `have` and `haveI` is that `haveI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ImportsBisTer.lean:16:74: Variable name `P` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _P
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [124855/124859] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MainTheoremPublishedInputsVariant (6185s)
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsVariant.lean:32:64: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsVariant.lean:32:117: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsVariant.lean:32:64: Unused tactic linter: `exact _root_.GlobalTheory.miStarRowClosing_alt_alt` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsVariant.lean:32:117: Unused tactic linter: `(intros; apply _root_.GlobalTheory.miStarRowClosing_alt_alt <;> assumption)` does nothing
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLiftStatement.lean:17:93: Unused tactic linter: `(intros; apply GlobalTheory.LiftInfRef.lift_inf <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
