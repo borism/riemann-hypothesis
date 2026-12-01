@@ -1,59 +1,3 @@
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalData.lean:74:107: Variable name `t` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _t
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalData.lean:74:109: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalData.lean:74:113: Variable name `n` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _n
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [125552/125558] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.EigenOccurrenceWithLocalDataStatement
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:16:147: Variable name `w` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _w
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:16:149: Variable name `Z` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _Z
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:16:155: Variable name `t` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _t
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:16:157: Variable name `nch` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _nch
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:16:161: Variable name `n` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _n
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:18:53: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:18:95: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EigenOccurrenceWithLocalDataStatement.lean:18:53: Unused tactic linter: `exact GlobalTheory.GalLoc.EigLoc.eig_at` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -198,3 +142,59 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsTwistedPlaceStatement.lean:18:99: Unused tactic linter: `(intros; apply GlobalTheory.GalLoc.twistedAt_atMem <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125570/125580] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.RowParameterOfLocalLanglands (2626s)
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RowParameterOfLocalLanglands.lean:35:115: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RowParameterOfLocalLanglands.lean:35:117: Variable name `nch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _nch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RowParameterOfLocalLanglands.lean:35:121: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [125571/125580] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CommutationFullnessOfReads
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CommutationFullnessOfReads.lean:62:0: automatically included section variable(s) unused in theorem `GlobalTheory.CommFullAll.iso_smul`:
+  [NumberField LL]
+  [Module (𝓞 LL) WL]
+  [IsScalarTower (𝓞 LL) LL WL]
+  [Module (𝓞 LL) WL']
+  [IsScalarTower (𝓞 LL) LL WL']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField
+  LL] [Module (𝓞 LL) WL] [IsScalarTower (𝓞 LL) LL WL] [Module (𝓞 LL) WL'] [IsScalarTower (𝓞 LL) LL WL'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [125572/125580] Replayed Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TwistOfPlaceInWeightSet
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TwistOfPlaceInWeightSet.lean:19:116: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TwistOfPlaceInWeightSet.lean:19:118: Variable name `nch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _nch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TwistOfPlaceInWeightSet.lean:19:122: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TwistOfPlaceInWeightSet.lean:19:124: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
