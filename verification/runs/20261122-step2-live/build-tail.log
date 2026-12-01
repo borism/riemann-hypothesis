@@ -1,11 +1,3 @@
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:81: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:46: Unused tactic linter: `exact GlobalTheory.RefTheta.main` does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRowThetaModuleStatement.lean:32:81: Unused tactic linter: `(intros; apply GlobalTheory.RefTheta.main <;> assumption)` does nothing
-
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 ⚠ [125500/125513] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LocalComponentsUnitarisableStatement
 warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalComponentsUnitarisableStatement.lean:29:75: this tactic is never executed
@@ -198,3 +190,11 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/InfinityTypeOfLiftStatement.lean:17:93: Unused tactic linter: `(intros; apply GlobalTheory.LiftInfRef.lift_inf <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [125511/125517] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsotypicRealNonzero (3079s)
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsotypicRealNonzero.lean:24:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
