@@ -120,7 +120,7 @@ cmd_prev() {  # prev VERDICT_DIR
     [ -e "$f" ] || continue
     awk -F'\t' '$1!="wave" && $8=="accepted"' "$f" | while IFS=$'\t' read -r wave job files tsha msha sm ss v; do
       local m="$OUT/prev-$wave-$job-manifest.tsv"
-      curl -fsSL --retry 4 -o "$m" "$REL/pool-$wave/$wave-job-$job-manifest.tsv" || { echo "prev: cannot fetch manifest of $wave job $job"; exit 1; }
+      curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o "$m" "$REL/pool-$wave/$wave-job-$job-manifest.tsv" || { echo "prev: cannot fetch manifest of $wave job $job"; exit 1; }
       [ "$(sha256sum "$m" | cut -d' ' -f1)" = "$msha" ] || { echo "prev: manifest of $wave job $job differs from the git verdict"; exit 1; }
       printf '%s\t%s\t%s\t%s\n' "$wave" "$job" "$tsha" "$m" >> "$OUT/prev-batches.tsv"
       grep -P '\.olean\t' "$m" | cut -f1 | sed 's|^\./lib/lean/||; s|\.olean$||; s|/|.|g' >> "$OUT/prev-modules.txt"
@@ -133,7 +133,7 @@ cmd_restore_prev() {  # restore-prev TSV (from `prev`, copied into the plan arti
   local t0=$SECONDS n=0
   while IFS=$'\t' read -r wave job tsha m; do
     local tar="$WORK/dl/$wave-job-$job.tar.zst" man; man="$(realpath "$(dirname "$1")/$(basename "$m")")"
-    curl -fsSL --retry 4 -o "$tar" "$REL/pool-$wave/$wave-job-$job.tar.zst"
+    curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o "$tar" "$REL/pool-$wave/$wave-job-$job.tar.zst"
     [ "$(sha256sum "$tar" | cut -d' ' -f1)" = "$tsha" ] || { say "restore-prev: $wave job $job tar differs from the git verdict (refusing)"; exit 1; }
     zstd -dc "$tar" | tar -C "$BUILD/.lake/build" -xf -
     ( cd "$BUILD/.lake/build" && awk -F'\t' '{print $3 "  " $1}' "$man" | sha256sum -c --quiet - ) || { say "restore-prev: $wave job $job unpacked files differ"; exit 1; }

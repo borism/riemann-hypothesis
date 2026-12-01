@@ -74,7 +74,7 @@ jobs:
           mkdir -p exp-out/plan && cp index/verification/checkpoints/step2/INDEX.tsv exp-out/plan/INDEX.tsv
           echo "INDEX $(git -C index rev-parse HEAD), verdicts $(git -C verdicts rev-parse HEAD)" | tee exp-out/plan/commits.txt
           tail -n +2 exp-out/plan/INDEX.tsv | while IFS=$'\t' read -r id utc f r ssha msha bp dp; do
-            curl -fsSL --retry 4 -o m.tsv "https://huggingface.co/datasets/bmaryshev/riemann-hypothesis-build-checkpoints/resolve/main/step2/step2-manifest-$id.tsv"
+            curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o m.tsv "https://huggingface.co/datasets/bmaryshev/riemann-hypothesis-build-checkpoints/resolve/main/step2/step2-manifest-$id.tsv"
             [ "$(sha256sum m.tsv | cut -d' ' -f1)" = "$msha" ] || { echo "manifest $id differs from INDEX"; exit 1; }
             grep -P '\.olean\t' m.tsv | cut -f1 | sed 's|^\./lib/lean/||; s|\.olean$||; s|/|.|g'
           done | sort -u > exp-out/plan/index-modules.txt

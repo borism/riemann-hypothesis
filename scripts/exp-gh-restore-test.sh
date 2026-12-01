@@ -45,7 +45,7 @@ cmd_setup() {
   sudo mkdir -p "$WORK" && sudo chown "$(id -u):$(id -g)" "$WORK"
   mkdir -p "$WORK/dl" "$TC"
   local t="$WORK/dl/lean-4.33.1-linux.tar.zst"
-  curl -fsSL --retry 4 -o "$t" https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
+  curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o "$t" https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
   local want; want="$(awk '$2=="lean-4.33.1-linux.tar.zst" {print $1}' "$HERE/toolchain-sha256.txt")"
   local got; got="$(sha256sum "$t" | cut -d' ' -f1)"
   [ -n "$want" ] && [ "$got" = "$want" ] || { say "toolchain sha256 MISMATCH: got $got want $want"; exit 1; }
@@ -72,8 +72,8 @@ cmd_restore() {
     ssha="$(cut -f5 <<<"$line")"; msha="$(cut -f6 <<<"$line")"; bpath="$(cut -f7 <<<"$line")"
     [ "$bpath" = "$BUILD" ] || { say "shard $id built at $bpath, not $BUILD"; exit 1; }
     local s="$WORK/dl/step2-shard-$id.tar.zst" m="$WORK/dl/step2-manifest-$id.tsv" t0=$SECONDS
-    curl -fsSL --retry 4 -o "$m" "$HF/step2/step2-manifest-$id.tsv"
-    curl -fsSL --retry 4 -o "$s" "$HF/step2/step2-shard-$id.tar.zst"
+    curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o "$m" "$HF/step2/step2-manifest-$id.tsv"
+    curl -fsSL --retry 10 --retry-delay 20 --retry-max-time 900 --retry-all-errors -o "$s" "$HF/step2/step2-shard-$id.tar.zst"
     [ "$(sha256sum "$s" | cut -d' ' -f1)" = "$ssha" ] || { say "shard $id sha256 differs from INDEX (refusing)"; exit 1; }
     [ "$(sha256sum "$m" | cut -d' ' -f1)" = "$msha" ] || { say "manifest $id sha256 differs from INDEX (refusing)"; exit 1; }
     say "shard $id: $(du -h "$s" | cut -f1) downloaded in $((SECONDS-t0)) s, shard+manifest sha256 match INDEX"
