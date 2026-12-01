@@ -1,4 +1,3 @@
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SidePtPartOfPackStatement.lean:20:71: Unused tactic linter: `exact _root_.GlobalTheory.PlugPt.pin_pt_of_bundle_witness` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -198,3 +197,4 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FireStatement.lean:16:121: Unused tactic linter: `(intros; apply _root_.GlobalTheory.FireAtRealisation.fire_alt <;> assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [110284/110290] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.RowGeoAtGridA (8004s)
