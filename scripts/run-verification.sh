@@ -72,6 +72,8 @@ Options (or the RH_* environment variables in brackets):
   --timeout-min N      [RH_STEP_TIMEOUT_MIN] stop step2/3 after N minutes (they resume next time)
   --attempt-anyway     [RH_ATTEMPT_ANYWAY=1] run steps 2-4 even if preflight says they cannot fit
   --dry-run            [RH_DRY_RUN=1]       print what would run; change nothing
+  (step4 only) RH_MIMALLOC_GENERIC_COLLECT=N  pass MIMALLOC_GENERIC_COLLECT=N into the judge's
+                       otherwise empty environment (published runs use 1000000 for the kernels)
   -h, --help
 
 Exit status of `all`: 0 only if Comparator ran and exited 0. 75 means a resource
@@ -358,6 +360,7 @@ cmd_step4() {
   set +e
   ( cg_enter step4; cd "$JUDGE_DIR"
     env -i HOME="$JUDGE_DIR" PATH="$TC_JUDGE/bin:/usr/bin:/bin" LEAN_ABORT_ON_PANIC=1 \
+      ${RH_MIMALLOC_GENERIC_COLLECT:+"MIMALLOC_GENERIC_COLLECT=$RH_MIMALLOC_GENERIC_COLLECT"} \
       lake comparator --config "$CLEAN/comparator.json" \
         --challenge-from-export "$RES/challenge.export" --solution-from-export "$RES/solution.export" ) \
     > "$RES/comparator.log" 2>&1
