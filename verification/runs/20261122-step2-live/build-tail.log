@@ -1,22 +1,3 @@
-  [apply] _lb
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsEigenformCopyOfEigensystem.lean:30:630: Variable name `l'` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _l'
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsEigenformCopyOfEigensystem.lean:39:540: Variable name `lb` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _lb
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsEigenformCopyOfEigensystem.lean:39:661: Variable name `l'` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _l'
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsEigenformCopyOfEigensystem.lean:40:96: this tactic is never executed
@@ -196,5 +177,24 @@ warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLift
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MultiplicityBoundOfLocalComponents.lean:32:189: Unused tactic linter: `(intros;
   apply _root_.GlobalTheory.HeightCounting.Up.multiplicity_bound_of_local_components_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [133787/133790] Built Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SeriesCoverOfPrimitive (5283s)
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SeriesCoverOfPrimitive.lean:15:74: Ambiguous namespace `Formalism.L2`: it is interpreted as `_root_.GlobalTheory.Formalism.L2` because this `open` occurs inside `namespace GlobalTheory.HeightCounting.U
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SeriesCoverOfPrimitive.lean:25:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SeriesCoverOfPrimitive.lean:25:195: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SeriesCoverOfPrimitive.lean:25:103: Unused tactic linter: `exact
+  _root_.GlobalTheory.HeightCounting.Up.ChoiceEx.stage_c_nonempty_of_published_inputs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SeriesCoverOfPrimitive.lean:25:195: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.HeightCounting.Up.ChoiceEx.stage_c_nonempty_of_published_inputs <;>
+    assumption)` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
