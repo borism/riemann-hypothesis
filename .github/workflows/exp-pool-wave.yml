@@ -98,7 +98,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.go == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 240
     strategy: {fail-fast: false, max-parallel: 16, matrix: {job: '${{ fromJSON(needs.plan.outputs.build) }}'}}
     env: {EXP_OUT: '${{ github.workspace }}/exp-out', EXP_LEAN_THREADS: '2'}
     steps:
@@ -128,7 +128,7 @@ jobs:
           s=exp-out/plan/slice-${{ matrix.job }}.txt
           [ -s "$s" ] || { echo "empty slice"; exit 0; }
           ! comm -12 <(sort "$s") exp-out/restored-modules.txt | grep -q . || { echo "slice contains available modules"; exit 1; }
-          EXP_BUILD_TIMEOUT=100m bash exp/scripts/exp-pool.sh build "$s" slice || echo "build did not finish; packing the modules that did" | tee -a exp-out/summary.txt
+          EXP_BUILD_TIMEOUT=200m bash exp/scripts/exp-pool.sh build "$s" slice || echo "build did not finish; packing the modules that did" | tee -a exp-out/summary.txt
           extra=$(grep -oE '\] Built [^ ]+' exp-out/build-slice.log | awk '{print $3}' | sort | comm -23 - <(sort "$s") | wc -l)
           echo "modules built outside the slice: $extra" | tee -a exp-out/summary.txt
           # every module this job built must be in its batch; a module outside the slice means the plan missed an import
