@@ -1,0 +1,50 @@
+      [apply] _bar
+    
+    Note: This linter can be disabled with `set_option linter.unusedVariables false`
+[2026-11-29T01:48:13Z] step2: stopped by timeout/TERM (rc=143); resume by re-running
+[2026-11-29T01:48:42Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-11-29T02:30:06Z] step2: rc=1; 158183 .olean files in the build tree; 96G in .lake; 14 GB free
+    - Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.CrystallineTowers.Closed
+    - Development.AutomorphicArithmetic.CommutativeAlgebra.EtaleCohomology.CIn
+    error: build failed
+[2026-11-29T02:30:06Z] ERROR: step2: lake build Main failed (rc=1); see /home/user/rh-verify/logs/step2-build.log
+[2026-11-29T02:31:03Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-11-29T02:57:53Z] step2: rc=1; 158183 .olean files in the build tree; 96G in .lake; 14 GB free
+    - Development.AutomorphicArithmetic.CommutativeAlgebra.EtaleCohomology.CIn
+    - Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.SiegelWeilFinCore
+    error: build failed
+[2026-11-29T02:57:53Z] ERROR: step2: lake build Main failed (rc=1); see /home/user/rh-verify/logs/step2-build.log
+[2026-11-29T02:59:28Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-11-30T05:30:21Z] step2: rc=143; 158255 .olean files in the build tree; 96G in .lake; 12 GB free
+    But this is not relevant for proofs because of proof irrelevance.
+    
+    Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+[2026-11-30T05:30:21Z] step2: stopped by timeout/TERM (rc=143); resume by re-running
+[2026-11-30T05:30:37Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-11-30T18:36:40Z] step2: rc=143; 160104 .olean files in the build tree; 99G in .lake; 12 GB free
+      apply _root_.GlobalTheory.SqCompare.theta_square_comparison <;> assumption)` does nothing
+    
+    Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[2026-11-30T18:36:40Z] step2: stopped by timeout/TERM (rc=143); resume by re-running
+[2026-11-30T18:37:09Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-12-01T02:07:14Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-12-01T20:45:51Z] step2: rc=143; 162908 .olean files in the build tree; 100G in .lake; 12 GB free
+      [apply] _c
+    
+    Note: This linter can be disabled with `set_option linter.unusedVariables false`
+[2026-12-01T20:45:51Z] step2: stopped by timeout/TERM (rc=143); resume by re-running
+[2026-12-01T20:45:57Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-12-02T02:18:53Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-12-02T17:00:10Z] step2: rc=143; 163596 .olean files in the build tree; 101G in .lake; 12 GB free
+        assumption)` does nothing
+    
+    Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[2026-12-02T17:00:10Z] step2: stopped by timeout/TERM (rc=143); resume by re-running
+[2026-12-02T17:00:18Z] step2: start (build clone, offline bubblewrap sandbox, 2 CPUs, stop below 3 GB free disk; memory: cgroup v1 cap 13 GB (kernel OOM-kills inside the group) plus a 60 s MemAvailable<512 MB watchdog;swap active: /dev/zram0 (7 GB) (not counted by the watchdog or the preflight);)
+[2026-12-02T17:26:22Z] step2: rc=0; 164463 .olean files in the build tree; 101G in .lake; 12 GB free
+    
+    Note: This linter can be disabled with `set_option linter.unusedTactic false`
+    Build completed successfully (173169 jobs).
+[2026-12-02T17:26:22Z] step2: done
+[2026-12-02T18:26:36Z] step2: already done
+[2026-12-02T19:07:16Z] step2: already done
