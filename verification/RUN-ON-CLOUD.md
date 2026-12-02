@@ -3,6 +3,8 @@
 Tracked in [issue #1](https://github.com/borism/riemann-hypothesis/issues/1). The driver is
 [`scripts/run-verification.sh`](../scripts/run-verification.sh).
 
+Steps 3 and 4 on one rented large machine: [`RUN-ON-BIG-MACHINE.md`](RUN-ON-BIG-MACHINE.md).
+
 ## Bottom line
 
 A standard cloud machine (4 cores, 15 GB RAM, about 59 GB of free disk) **can complete step 1 only**
