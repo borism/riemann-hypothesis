@@ -1,11 +1,8 @@
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:53:2: Try this: 
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/CompanionTheory/RealGroups/GeneralUnitaryRepresentations/ArchimedeanJacquetSegments/SomeRed.lean:150:4: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -13,7 +10,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:54:2: Try this: 
+warning: src/CompanionTheory/RealGroups/GeneralUnitaryRepresentations/ArchimedeanJacquetSegments/SomeRed.lean:184:4: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -21,7 +18,16 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:55:2: Try this: 
+⚠ [132832/132847] Replayed CompanionTheory.RealGroups.GeneralUnitaryRepresentations.ArchimedeanJacquetSegments.SegmentSubquotients.RhoNuRhoOfC
+warning: src/CompanionTheory/RealGroups/GeneralUnitaryRepresentations/ArchimedeanJacquetSegments/SegmentSubquotients/RhoNuRhoOfC.lean:58:75: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.mk_one, Matrix.cons_val_one, Matrix.cons_val_fin_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [132840/132850] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LocMemKOneOfSame
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocMemKOneOfSame.lean:26:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -29,15 +35,8 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:93:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:94:2: Try this: 
+⚠ [132841/132851] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsSphericalIffUnrOfLawsT
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsSphericalIffUnrOfLawsT.lean:75:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -45,7 +44,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:118:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsSphericalIffUnrOfLawsT.lean:93:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -53,51 +52,8 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:146:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:147:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeDescent.lean:267:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.ffMap_algebraMap_eq_bcEmb`:
-  [E.IsElliptic]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [E.IsElliptic] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [27411/27423] Replayed GroundTheory.ArithmeticGeometry.AbelianVarieties.TorsionGalois
-warning: src/GroundTheory/ArithmeticGeometry/AbelianVarieties/TorsionGalois.lean:106:0: automatically included section variable(s) unused in theorem `GroundTheory.Arith.Abelian.isOpen_of_forall_apply_eq_apply_eq_mem`:
-  [DecidableEq L]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq L] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [27413/27423] Replayed GroundTheory.GlobalFields.ComplexMultiplication.BaseChangeGalois
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeGalois.lean:20:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.baseChange_map_algEquiv`:
-  [E.IsElliptic]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [E.IsElliptic] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeGalois.lean:55:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.map_galFF_curve'`:
-  [E.IsElliptic]
-  [E'.IsElliptic]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [E.IsElliptic] [E'.IsElliptic] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [27414/27423] Replayed GroundTheory.GlobalFields.ComplexMultiplication.BaseChangeField
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeField.lean:100:2: Try this: 
+⚠ [132848/132856] Replayed Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsPadicEquiv
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsPadicEquiv.lean:21:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -105,13 +61,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeField.lean:105:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.isAlgebraic_coeffs`:
-  [E.IsElliptic]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [E.IsElliptic] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeField.lean:174:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsPadicEquiv.lean:22:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -119,61 +69,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/BaseChangeField.lean:231:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.galFF_bcEmb`:
-  [E.IsElliptic]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [E.IsElliptic] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [27417/27441] Replayed GroundTheory.GlobalFields.ComplexMultiplication.AlgebraicityHom
-warning: src/GroundTheory/GlobalFields/ComplexMultiplication/AlgebraicityHom.lean:77:0: automatically included section variable(s) unused in theorem `GroundTheory.Global.homMap_toHom`:
-  [IsAlgClosed F']
-  [DecidableEq F']
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsAlgClosed F'] [DecidableEq F'] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [27495/27499] Replayed GroundTheory.HeightsAndTheta.Heights.DiscreteValuationNumbers.PSegreFlagClosurePullback
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PSegreFlagClosurePullback.lean:167:2: Try this: 
-  letI̵
-
-The goal is a proposition, so `let` is preferred over `letI`.
-The difference between `let` and `letI` is that `letI` inlines the value.
-But this is not relevant for proofs because of proof irrelevance.
-
-Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [27500/27503] Replayed GroundTheory.HeightsAndTheta.Heights.DiscreteValuationNumbers.PHomLocRingDimLe
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:22:0: automatically included section variable(s) unused in theorem `GroundTheory.Heights₂.Heights.NumbersDVR.HomLocRingDimLe.frac_zero`:
-  [DecidableEq K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:25:0: automatically included section variable(s) unused in theorem `GroundTheory.Heights₂.Heights.NumbersDVR.HomLocRingDimLe.frac_one`:
-  [DecidableEq K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:28:0: automatically included section variable(s) unused in theorem `GroundTheory.Heights₂.Heights.NumbersDVR.HomLocRingDimLe.frac_add`:
-  [DecidableEq K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:32:0: automatically included section variable(s) unused in theorem `GroundTheory.Heights₂.Heights.NumbersDVR.HomLocRingDimLe.frac_mul`:
-  [DecidableEq K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:47:0: automatically included section variable(s) unused in theorem `GroundTheory.Heights₂.Heights.NumbersDVR.HomLocRingDimLe.frac_ne_zero`:
-  [DecidableEq K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [DecidableEq K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:254:2: Try this: 
+warning: src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsPadicEquiv.lean:31:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -181,7 +77,22 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PHomLocRingDimLe.lean:273:2: Try this: 
+⚠ [132850/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MGoodRef
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MGoodRef.lean:19:187: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [132852/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MRecLawsH
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MRecLawsH.lean:21:85: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MRecLawsH.lean:21:85: Unused tactic linter: `obtain ⟨a, ha, ε, -, H⟩ := H` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132853/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LocGRankOne
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocGRankOne.lean:25:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -189,8 +100,8 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [27501/27503] Replayed GroundTheory.HeightsAndTheta.Heights.DiscreteValuationNumbers.PLocalQuotRing
-warning: src/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PLocalQuotRing.lean:18:2: Try this: 
+⚠ [132855/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LocalComponentMatchesOfHoweDuality
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocalComponentMatchesOfHoweDuality.lean:48:2: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -198,3 +109,92 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [132856/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsLocallySplitLift
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLocallySplitLift.lean:31:78: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLocallySplitLift.lean:31:145: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLocallySplitLift.lean:31:78: Unused tactic linter: `exact _root_.UpperTheory.One.M.liftSplitLocal_of_howeDuality_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLocallySplitLift.lean:31:145: Unused tactic linter: `(intros;
+  apply _root_.UpperTheory.One.M.liftSplitLocal_of_howeDuality_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132857/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.BaseChangeLocalLanglandsAtTrivialTwist
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeLocalLanglandsAtTrivialTwist.lean:45:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeLocalLanglandsAtTrivialTwist.lean:45:167: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeLocalLanglandsAtTrivialTwist.lean:45:89: Unused tactic linter: `exact _root_.GlobalTheory.LiftRef.baseChange_local_at_trivial_character_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeLocalLanglandsAtTrivialTwist.lean:45:167: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.LiftRef.baseChange_local_at_trivial_character_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132859/132866] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SphericalBaseChangeInertCompatible
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalBaseChangeInertCompatible.lean:32:76: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalBaseChangeInertCompatible.lean:32:141: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalBaseChangeInertCompatible.lean:32:76: Unused tactic linter: `exact _root_.UpperTheory.One.M.sphInert_of_isoTyp_comap_ne_bot` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalBaseChangeInertCompatible.lean:32:141: Unused tactic linter: `(intros;
+  apply _root_.UpperTheory.One.M.sphInert_of_isoTyp_comap_ne_bot <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132860/132867] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CoreAltAltTer
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoreAltAltTer.lean:79:6: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoreAltAltTer.lean:92:41: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132861/132867] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.BaseChangeInfinitesimalCharacter
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeInfinitesimalCharacter.lean:52:88: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeInfinitesimalCharacter.lean:52:165: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeInfinitesimalCharacter.lean:52:88: Unused tactic linter: `exact _root_.GlobalTheory.LiftInfRef.baseChange_archimedean_compatible_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BaseChangeInfinitesimalCharacter.lean:52:165: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.LiftInfRef.baseChange_archimedean_compatible_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [132862/132867] Replayed Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SphericalLocalComponentAwayFromLevel
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:21:153: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:61:177: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:62:94: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:62:177: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:62:94: Unused tactic linter: `exact _root_.GlobalTheory.RowSphOff.spherical_localComponent_away_from_level_alt` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SphericalLocalComponentAwayFromLevel.lean:62:177: Unused tactic linter: `(intros;
+  apply _root_.GlobalTheory.RowSphOff.spherical_localComponent_away_from_level_alt <;> assumption)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
