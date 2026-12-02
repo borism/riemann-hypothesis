@@ -154,7 +154,7 @@ jobs:
     needs: [plan, build]
     if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.go == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150
     strategy: {fail-fast: false, matrix: {s: '${{ fromJSON(needs.plan.outputs.spot) }}'}}
     env: {EXP_OUT: '${{ github.workspace }}/exp-out', EXP_LEAN_THREADS: '2'}
     steps:
@@ -201,7 +201,7 @@ jobs:
           : > exp-out/compare.tsv
           if [ -s sample.txt ]; then
             while read -r m; do p="${m//.//}"; for e in olean olean.hash ilean ilean.hash trace; do rm -f "/home/user/rh-verify/build/.lake/build/lib/lean/$p.$e"; done; rm -f "/home/user/rh-verify/build/.lake/build/ir/$p.c" "/home/user/rh-verify/build/.lake/build/ir/$p.c.hash"; done < sample.txt
-            EXP_BUILD_TIMEOUT=60m bash exp/scripts/exp-pool.sh build sample.txt spot || true
+            EXP_BUILD_TIMEOUT=120m bash exp/scripts/exp-pool.sh build sample.txt spot || true
             bash exp/scripts/exp-pool.sh compare sample.txt exp-out/in/*-manifest.tsv || true
           fi
           bash exp/scripts/exp-pool.sh resources || true
